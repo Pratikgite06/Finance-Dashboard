@@ -1,0 +1,67 @@
+{
+  "total_revenue": 20710562.64,
+  "total_expense": 14348256.33,
+  "net_profit": 6362306.31,
+  "avg_profit_margin_pct": 28.23,
+  "yoy_revenue_growth_pct_2025_vs_2024": 13.94,
+  "revenue_trend": {
+    "monthly_slope": 6187.66,
+    "r_squared": 0.064,
+    "p_value": 0.23117,
+    "interpretation": "no statistically significant trend",
+    "next_3_months_forecast": [
+      940285.88,
+      946473.54,
+      952661.2
+    ]
+  },
+  "revenue_by_region": {
+    "North": 5982181.35,
+    "East": 5146824.47,
+    "West": 5056091.2,
+    "South": 4525465.62
+  },
+  "revenue_by_product_line": {
+    "Software": 10138423.88,
+    "Hardware": 6666271.8,
+    "Services": 3905866.96
+  },
+  "expense_by_department": {
+    "R&D": 5144087.99,
+    "Marketing": 3110529.02,
+    "Operations": 2460909.22,
+    "Sales": 1948351.32,
+    "Admin": 1684378.78
+  },
+  "expense_by_category": {
+    "Salaries": 2386860.82,
+    "Prototyping": 1922258.24,
+    "Software Licenses": 1421662.21,
+    "Content": 1197446.23,
+    "Events": 1180198.04,
+    "Maintenance": 883337.64,
+    "Logistics": 796378.14,
+    "Utilities": 781193.44,
+    "Commissions": 753837.92,
+    "Digital Ads": 732884.75,
+    "Client Entertainment": 675517.74,
+    "Office Rent": 587658.09,
+    "Travel": 518995.66,
+    "Insurance": 510027.41
+  },
+  "marketing_revenue_correlation": {
+    "pearson_r": -0.212,
+    "p_value": 0.3195,
+    "interpretation": "weak or non-significant relationship"
+  },
+  "anomalous_months_net_profit": [
+    "2024-07"
+  ],
+  "expense_volatility_by_department_cv_pct": {
+    "Admin": 20.3,
+    "Marketing": 17.9,
+    "Operations": 20.3,
+    "R&D": 17.6,
+    "Sales": 19.7
+  }
+}

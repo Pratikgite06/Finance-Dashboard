@@ -1,0 +1,487 @@
+Date,Department,Category,Amount,Description,Amount_Imputed
+2024-01-01,Sales,Commissions,17847.68,Q1 spend,False
+2024-01-01,Marketing,Content,31360.05,internal,True
+2024-01-04,Operations,Logistics,24913.9,Not specified,False
+2024-01-04,Operations,Utilities,18136.92,internal,False
+2024-01-06,Sales,Commissions,17243.68,vendor payment,False
+2024-01-10,Marketing,Events,36138.38,Q1 spend,False
+2024-01-11,Operations,Maintenance,28770.53,vendor payment,False
+2024-01-14,Sales,Commissions,16457.86,vendor payment,False
+2024-01-16,Marketing,Digital Ads,27378.33,vendor payment,False
+2024-01-17,Marketing,Digital Ads,32859.47,Q1 spend,False
+2024-01-18,R&D,Prototyping,35739.0,vendor payment,False
+2024-01-21,Marketing,Digital Ads,35216.3,vendor payment,False
+2024-01-21,R&D,Prototyping,41697.1,vendor payment,False
+2024-01-22,Admin,Insurance,20084.53,vendor payment,False
+2024-01-24,Admin,Office Rent,21348.8,internal,False
+2024-01-25,Sales,Client Entertainment,23078.75,vendor payment,False
+2024-01-25,Admin,Salaries,14747.73,Q1 spend,False
+2024-01-26,Operations,Logistics,21955.31,Not specified,False
+2024-01-26,Operations,Utilities,23056.22,Not specified,False
+2024-01-27,Admin,Salaries,20800.0,Q1 spend,False
+2024-02-01,Admin,Office Rent,13137.05,Not specified,False
+2024-02-02,Marketing,Digital Ads,36320.78,vendor payment,False
+2024-02-04,R&D,Prototyping,35605.52,Not specified,False
+2024-02-05,Admin,Insurance,21204.06,Not specified,False
+2024-02-05,Sales,Commissions,20632.17,Q1 spend,False
+2024-02-08,Operations,Utilities,22840.19,Q3 spend,False
+2024-02-09,Admin,Office Rent,16083.81,Not specified,False
+2024-02-13,R&D,Prototyping,61861.22,Q1 spend,False
+2024-02-13,R&D,Software Licenses,53083.0,vendor payment,False
+2024-02-17,Operations,Logistics,30339.0,Not specified,False
+2024-02-17,R&D,Software Licenses,59271.22,vendor payment,False
+2024-02-21,Sales,Travel,19457.0,vendor payment,False
+2024-02-22,Operations,Logistics,17125.72,internal,False
+2024-02-22,Sales,Travel,13341.33,Not specified,False
+2024-02-22,Admin,Salaries,18418.17,internal,False
+2024-02-25,Sales,Client Entertainment,15090.3,internal,False
+2024-02-27,Operations,Utilities,20135.04,Q1 spend,False
+2024-03-03,Marketing,Events,23832.94,Q1 spend,False
+2024-03-04,Admin,Insurance,14585.79,Not specified,False
+2024-03-06,Admin,Salaries,12475.07,internal,False
+2024-03-06,Sales,Client Entertainment,13368.7,Q1 spend,False
+2024-03-06,Operations,Utilities,28852.76,vendor payment,False
+2024-03-07,Admin,Insurance,20696.37,Q1 spend,False
+2024-03-08,Sales,Commissions,23675.37,Not specified,False
+2024-03-09,R&D,Salaries,48634.85,Q1 spend,False
+2024-03-09,Operations,Maintenance,19252.17,Not specified,False
+2024-03-14,Operations,Utilities,20169.08,vendor payment,False
+2024-03-16,Marketing,Content,31360.05,Q1 spend,True
+2024-03-16,R&D,Salaries,43450.66,internal,False
+2024-03-17,Marketing,Content,21665.13,Not specified,False
+2024-03-17,Operations,Logistics,25351.0,vendor payment,False
+2024-03-22,Operations,Utilities,27923.14,internal,False
+2024-03-23,R&D,Prototyping,50936.59,Not specified,False
+2024-03-24,Sales,Client Entertainment,14673.0,internal,False
+2024-03-24,Admin,Office Rent,19404.65,Q1 spend,False
+2024-03-25,Marketing,Content,37296.09,Q1 spend,False
+2024-03-25,Admin,Insurance,13303.88,Q1 spend,False
+2024-03-26,R&D,Software Licenses,56538.35,vendor payment,False
+2024-03-26,Sales,Client Entertainment,14195.55,vendor payment,False
+2024-03-28,Sales,Commissions,21907.83,Not specified,False
+2024-04-03,Sales,Client Entertainment,18486.56,internal,True
+2024-04-06,R&D,Software Licenses,66680.92,internal,False
+2024-04-09,Sales,Client Entertainment,18486.56,Not specified,True
+2024-04-10,Admin,Office Rent,20945.21,vendor payment,False
+2024-04-12,Marketing,Digital Ads,32727.09,vendor payment,False
+2024-04-13,Admin,Insurance,21158.37,vendor payment,False
+2024-04-14,Admin,Salaries,13991.81,Not specified,False
+2024-04-17,R&D,Salaries,60064.44,vendor payment,False
+2024-04-18,Operations,Maintenance,25879.62,internal,False
+2024-04-18,Operations,Logistics,17389.15,vendor payment,False
+2024-04-19,Operations,Utilities,20459.16,internal,False
+2024-04-19,R&D,Salaries,41700.52,Q2 spend,False
+2024-04-20,Sales,Client Entertainment,22727.65,Q2 spend,False
+2024-04-20,Sales,Commissions,18552.9,vendor payment,False
+2024-04-22,Admin,Salaries,13395.53,Q2 spend,False
+2024-04-25,Marketing,Events,27304.9,Not specified,False
+2024-04-25,Marketing,Digital Ads,35309.39,vendor payment,False
+2024-05-05,Sales,Travel,17877.18,internal,False
+2024-05-06,Operations,Maintenance,20382.39,vendor payment,False
+2024-05-06,R&D,Prototyping,55694.86,vendor payment,False
+2024-05-06,R&D,Prototyping,61440.13,Q2 spend,False
+2024-05-12,Operations,Utilities,29108.0,Not specified,False
+2024-05-12,Operations,Logistics,23089.98,vendor payment,True
+2024-05-13,Marketing,Digital Ads,33574.63,internal,False
+2024-05-13,Admin,Office Rent,21384.0,vendor payment,False
+2024-05-15,R&D,Salaries,58197.06,Q2 spend,True
+2024-05-16,Marketing,Content,26482.0,vendor payment,False
+2024-05-16,Marketing,Content,39365.68,Not specified,False
+2024-05-16,Sales,Client Entertainment,24526.81,vendor payment,False
+2024-05-16,Admin,Office Rent,16595.99,vendor payment,False
+2024-05-16,Admin,Insurance,17738.2,vendor payment,False
+2024-05-18,Operations,Utilities,18156.61,Not specified,False
+2024-05-19,Sales,Commissions,17614.38,Not specified,False
+2024-05-19,Operations,Maintenance,15533.59,Not specified,False
+2024-05-20,Sales,Travel,14041.59,vendor payment,False
+2024-05-22,R&D,Salaries,59824.76,vendor payment,False
+2024-05-26,Admin,Salaries,16748.56,Q2 spend,False
+2024-06-02,Marketing,Content,34570.12,vendor payment,False
+2024-06-07,R&D,Salaries,57176.3,internal,False
+2024-06-08,Marketing,Events,26149.03,vendor payment,False
+2024-06-08,Operations,Logistics,18499.49,Q3 spend,False
+2024-06-11,R&D,Software Licenses,56663.12,Not specified,False
+2024-06-12,Sales,Commissions,18674.35,Q2 spend,False
+2024-06-12,Admin,Salaries,12324.38,internal,False
+2024-06-14,Marketing,Content,39183.11,vendor payment,False
+2024-06-14,Admin,Salaries,12923.17,Not specified,False
+2024-06-15,Sales,Client Entertainment,18789.12,vendor payment,False
+2024-06-18,Operations,Utilities,20019.5,internal,False
+2024-06-18,R&D,Salaries,61891.73,Q2 spend,False
+2024-06-20,Marketing,Content,37962.82,vendor payment,False
+2024-06-21,Admin,Insurance,16725.38,Not specified,False
+2024-06-24,Marketing,Content,26398.0,Q2 spend,False
+2024-06-25,Sales,Client Entertainment,13456.26,vendor payment,False
+2024-06-25,Admin,Salaries,14573.61,vendor payment,False
+2024-06-25,Sales,Commissions,19550.84,internal,False
+2024-06-28,Operations,Utilities,28578.19,vendor payment,False
+2024-07-01,R&D,Salaries,58197.06,internal,True
+2024-07-01,R&D,Software Licenses,44318.0,vendor payment,False
+2024-07-02,Operations,Logistics,22663.11,Q1 spend,False
+2024-07-02,R&D,Software Licenses,40114.73,Not specified,False
+2024-07-04,Marketing,Digital Ads,33337.0,Q2 spend,False
+2024-07-05,Sales,Travel,15973.68,vendor payment,False
+2024-07-06,Marketing,Digital Ads,21872.46,internal,False
+2024-07-07,Operations,Utilities,24061.07,Not specified,False
+2024-07-07,Admin,Salaries,21532.0,Not specified,False
+2024-07-07,Marketing,Events,32851.25,Q3 spend,False
+2024-07-07,R&D,Software Licenses,53918.87,internal,False
+2024-07-08,Admin,Insurance,17653.64,vendor payment,False
+2024-07-08,Marketing,Content,32482.77,internal,False
+2024-07-12,R&D,Software Licenses,64040.56,Not specified,False
+2024-07-13,Operations,Utilities,28882.27,Not specified,False
+2024-07-14,Marketing,Digital Ads,25198.25,Q3 spend,False
+2024-07-15,Operations,Maintenance,20195.34,Not specified,False
+2024-07-16,Operations,Utilities,22456.0,Q3 spend,False
+2024-07-17,Marketing,Content,22072.79,vendor payment,False
+2024-07-18,Sales,Commissions,19528.0,internal,False
+2024-07-19,Admin,Office Rent,12341.64,Not specified,False
+2024-07-19,Admin,Insurance,21249.79,vendor payment,False
+2024-07-20,Sales,Travel,13460.25,internal,False
+2024-07-21,Marketing,Events,35551.94,internal,False
+2024-07-24,Operations,Maintenance,19920.15,vendor payment,False
+2024-07-24,R&D,Salaries,56443.0,internal,False
+2024-07-27,Sales,Commissions,17300.76,Not specified,False
+2024-08-02,Marketing,Digital Ads,26200.65,Not specified,False
+2024-08-02,Operations,Maintenance,30787.25,vendor payment,False
+2024-08-04,R&D,Salaries,64418.97,Not specified,False
+2024-08-07,Admin,Insurance,19870.42,Q3 spend,False
+2024-08-10,Marketing,Events,29561.69,internal,False
+2024-08-11,R&D,Prototyping,60380.0,internal,False
+2024-08-12,Admin,Insurance,14441.34,Q3 spend,False
+2024-08-16,Marketing,Content,38831.6,internal,False
+2024-08-18,Sales,Client Entertainment,13808.88,Q3 spend,False
+2024-08-23,Sales,Commissions,24986.89,Q3 spend,False
+2024-08-23,Sales,Client Entertainment,20396.01,vendor payment,False
+2024-08-24,R&D,Salaries,48831.73,Not specified,False
+2024-08-25,Sales,Travel,19903.04,vendor payment,False
+2024-08-25,Sales,Client Entertainment,23235.31,Not specified,False
+2024-08-25,R&D,Prototyping,54527.34,vendor payment,False
+2024-08-27,Admin,Insurance,17649.89,Q3 spend,False
+2024-09-01,R&D,Prototyping,52187.9,internal,True
+2024-09-03,Operations,Logistics,19011.57,internal,False
+2024-09-05,Admin,Office Rent,18040.78,Q3 spend,False
+2024-09-08,Operations,Utilities,31336.85,Not specified,False
+2024-09-08,Marketing,Content,31360.05,internal,False
+2024-09-08,Admin,Salaries,21763.11,vendor payment,False
+2024-09-10,R&D,Salaries,54915.0,vendor payment,False
+2024-09-12,Marketing,Events,33965.4,internal,False
+2024-09-13,Marketing,Content,26072.95,internal,False
+2024-09-13,R&D,Salaries,35596.04,Not specified,False
+2024-09-14,Admin,Office Rent,16989.8,Q3 spend,False
+2024-09-17,Sales,Client Entertainment,16982.15,Not specified,False
+2024-09-18,Marketing,Events,31308.0,internal,False
+2024-09-18,Sales,Client Entertainment,17101.75,vendor payment,False
+2024-09-20,Operations,Maintenance,23556.55,internal,False
+2024-09-21,Admin,Insurance,17304.61,Q3 spend,False
+2024-09-22,Marketing,Events,36241.0,Not specified,False
+2024-09-24,Operations,Logistics,21161.0,Q3 spend,False
+2024-09-27,Sales,Commissions,24030.6,Not specified,False
+2024-09-27,Marketing,Content,22260.0,Not specified,False
+2024-10-02,Admin,Salaries,12334.29,vendor payment,False
+2024-10-03,Sales,Commissions,16489.53,Q4 spend,False
+2024-10-04,R&D,Prototyping,52187.9,Not specified,True
+2024-10-06,R&D,Salaries,54552.84,Not specified,False
+2024-10-07,R&D,Prototyping,48100.16,Q4 spend,False
+2024-10-07,Operations,Maintenance,24096.98,Not specified,False
+2024-10-09,Admin,Office Rent,19778.0,vendor payment,False
+2024-10-10,Operations,Utilities,24707.29,Not specified,True
+2024-10-11,Marketing,Content,30071.69,internal,False
+2024-10-12,Operations,Maintenance,24800.67,Not specified,False
+2024-10-13,Sales,Client Entertainment,14023.04,Not specified,False
+2024-10-16,Sales,Client Entertainment,14987.53,Not specified,False
+2024-10-18,Marketing,Content,30579.94,internal,False
+2024-10-20,R&D,Salaries,58197.06,Not specified,True
+2024-10-22,Admin,Insurance,17124.01,internal,False
+2024-10-23,Operations,Maintenance,29960.7,Q4 spend,False
+2024-10-25,Marketing,Events,29199.11,internal,False
+2024-10-28,R&D,Software Licenses,55676.68,Q4 spend,False
+2024-11-01,Sales,Commissions,19194.59,Not specified,False
+2024-11-02,Sales,Travel,19341.6,Not specified,False
+2024-11-05,Operations,Logistics,29414.0,vendor payment,False
+2024-11-06,Sales,Travel,18970.88,Q4 spend,False
+2024-11-08,Sales,Commissions,17340.6,Q4 spend,False
+2024-11-09,Admin,Insurance,18672.97,Not specified,False
+2024-11-12,Operations,Logistics,30089.05,internal,False
+2024-11-14,Operations,Utilities,27612.83,vendor payment,False
+2024-11-14,Marketing,Digital Ads,27261.54,vendor payment,False
+2024-11-15,R&D,Prototyping,67697.23,Not specified,False
+2024-11-16,Admin,Office Rent,21374.0,internal,False
+2024-11-17,Sales,Commissions,25949.87,internal,False
+2024-11-20,Operations,Maintenance,16729.0,Q4 spend,False
+2024-11-21,R&D,Prototyping,34680.86,Q4 spend,False
+2024-11-22,Marketing,Digital Ads,35205.84,Not specified,False
+2024-11-23,Operations,Maintenance,20203.45,internal,False
+2024-11-25,Admin,Office Rent,12967.61,internal,False
+2024-11-25,Admin,Office Rent,19739.0,Not specified,False
+2024-11-27,Marketing,Digital Ads,26451.0,internal,False
+2024-11-28,Admin,Insurance,18951.53,internal,False
+2024-11-28,R&D,Salaries,63062.03,Not specified,False
+2024-12-01,Admin,Insurance,12078.97,internal,False
+2024-12-03,Marketing,Content,33800.09,Not specified,False
+2024-12-04,R&D,Software Licenses,61312.87,Not specified,False
+2024-12-06,Admin,Salaries,14055.96,vendor payment,False
+2024-12-06,Sales,Client Entertainment,23824.12,Not specified,False
+2024-12-08,Admin,Insurance,17741.66,Not specified,False
+2024-12-08,Sales,Commissions,14651.74,Not specified,False
+2024-12-08,Marketing,Content,29867.25,internal,False
+2024-12-09,Operations,Logistics,20294.54,Not specified,False
+2024-12-10,Marketing,Events,25472.14,Q4 spend,False
+2024-12-10,Marketing,Events,34809.8,Q4 spend,False
+2024-12-13,Operations,Maintenance,18116.81,Not specified,False
+2024-12-13,R&D,Software Licenses,56973.23,internal,False
+2024-12-15,Admin,Salaries,15461.75,Not specified,False
+2024-12-17,Marketing,Content,34802.31,internal,False
+2024-12-17,Sales,Travel,18533.72,Q4 spend,False
+2024-12-18,Admin,Office Rent,16978.0,internal,False
+2024-12-19,R&D,Prototyping,66625.75,vendor payment,False
+2024-12-19,Operations,Maintenance,30758.23,Not specified,False
+2024-12-21,R&D,Software Licenses,65247.18,Not specified,False
+2024-12-23,R&D,Prototyping,56154.11,internal,False
+2024-12-23,Marketing,Content,39917.55,internal,False
+2024-12-24,Sales,Commissions,14777.22,Not specified,False
+2024-12-25,Operations,Maintenance,17241.91,internal,False
+2025-01-01,Operations,Maintenance,29630.16,Q1 spend,False
+2025-01-02,Operations,Utilities,29239.27,Not specified,False
+2025-01-05,Admin,Insurance,22687.92,internal,False
+2025-01-05,Sales,Travel,26278.36,Q1 spend,False
+2025-01-09,R&D,Prototyping,37736.63,internal,False
+2025-01-10,Operations,Utilities,30201.49,vendor payment,False
+2025-01-11,Marketing,Content,39240.0,Not specified,False
+2025-01-11,Admin,Salaries,21123.0,vendor payment,False
+2025-01-11,Marketing,Events,36764.53,Q1 spend,False
+2025-01-15,Marketing,Content,28557.53,vendor payment,False
+2025-01-16,R&D,Prototyping,49162.63,vendor payment,False
+2025-01-17,R&D,Prototyping,54017.5,Not specified,False
+2025-01-18,Admin,Insurance,16449.4,vendor payment,False
+2025-01-20,Marketing,Digital Ads,35984.65,Q1 spend,False
+2025-01-21,Operations,Logistics,23516.85,internal,False
+2025-01-22,Admin,Salaries,13193.52,internal,False
+2025-01-23,R&D,Software Licenses,65195.74,internal,False
+2025-01-26,Admin,Salaries,12154.2,vendor payment,False
+2025-02-01,Sales,Travel,19251.58,Q1 spend,False
+2025-02-04,Admin,Salaries,20383.55,Not specified,False
+2025-02-04,R&D,Prototyping,47208.93,vendor payment,False
+2025-02-06,Operations,Utilities,18005.23,Not specified,False
+2025-02-06,Operations,Maintenance,30986.5,internal,False
+2025-02-07,Operations,Maintenance,30200.11,Not specified,False
+2025-02-09,Sales,Commissions,16142.73,vendor payment,False
+2025-02-13,R&D,Prototyping,52187.9,Q1 spend,True
+2025-02-15,Marketing,Events,31357.0,Q1 spend,True
+2025-02-18,Operations,Utilities,26093.89,Not specified,False
+2025-02-18,Admin,Salaries,17555.03,Q1 spend,False
+2025-02-20,Sales,Travel,19016.02,Q1 spend,False
+2025-02-21,Operations,Logistics,29294.0,vendor payment,False
+2025-02-22,R&D,Prototyping,57642.97,Q1 spend,False
+2025-02-23,Operations,Utilities,25032.74,vendor payment,False
+2025-02-23,Admin,Insurance,13770.58,vendor payment,False
+2025-02-24,R&D,Prototyping,40653.92,Q1 spend,False
+2025-02-26,Marketing,Events,37670.16,internal,False
+2025-02-26,Sales,Commissions,23595.64,Not specified,False
+2025-02-27,R&D,Prototyping,36110.8,internal,False
+2025-02-27,Admin,Office Rent,17936.42,Q1 spend,False
+2025-03-01,Admin,Insurance,12516.41,Q1 spend,False
+2025-03-03,R&D,Prototyping,48682.71,Q1 spend,False
+2025-03-03,Operations,Maintenance,21182.24,internal,False
+2025-03-03,Operations,Logistics,31046.62,Q1 spend,False
+2025-03-04,Sales,Commissions,26788.18,vendor payment,False
+2025-03-05,Operations,Maintenance,17582.48,Not specified,False
+2025-03-08,Admin,Salaries,23926.39,internal,False
+2025-03-10,Operations,Maintenance,32618.5,vendor payment,False
+2025-03-11,R&D,Prototyping,52187.9,internal,True
+2025-03-11,Marketing,Content,22001.39,internal,False
+2025-03-13,Admin,Salaries,21532.0,Not specified,False
+2025-03-16,Marketing,Events,31357.0,internal,False
+2025-03-16,Admin,Office Rent,24040.11,vendor payment,False
+2025-03-16,Sales,Travel,15800.34,vendor payment,False
+2025-03-19,Marketing,Events,37757.0,Not specified,False
+2025-03-20,Operations,Maintenance,30032.0,vendor payment,False
+2025-03-22,R&D,Prototyping,64995.58,internal,False
+2025-03-25,Marketing,Events,24939.76,Q1 spend,False
+2025-03-25,Operations,Logistics,23089.98,Not specified,True
+2025-03-26,Marketing,Events,27717.9,Not specified,False
+2025-03-26,Sales,Commissions,16816.91,internal,False
+2025-03-27,Sales,Client Entertainment,21310.95,Not specified,False
+2025-03-28,Admin,Office Rent,18426.43,Q1 spend,True
+2025-04-01,Sales,Commissions,24873.57,Not specified,False
+2025-04-05,Sales,Travel,21565.88,internal,False
+2025-04-05,Operations,Maintenance,27938.64,Q2 spend,False
+2025-04-05,R&D,Prototyping,47800.1,Q2 spend,False
+2025-04-06,Admin,Salaries,16191.98,internal,False
+2025-04-07,Sales,Commissions,23129.0,vendor payment,False
+2025-04-08,R&D,Software Licenses,45229.29,vendor payment,False
+2025-04-09,Admin,Office Rent,18426.43,Q2 spend,True
+2025-04-10,Operations,Logistics,19263.39,Not specified,False
+2025-04-11,Operations,Logistics,21811.0,Not specified,False
+2025-04-12,Admin,Office Rent,24341.0,Not specified,False
+2025-04-14,Marketing,Content,36946.03,internal,False
+2025-04-16,Operations,Logistics,19020.04,Not specified,False
+2025-04-18,Marketing,Events,29318.0,internal,False
+2025-04-18,R&D,Salaries,70017.57,internal,False
+2025-04-19,Operations,Maintenance,25538.58,vendor payment,False
+2025-04-19,Operations,Logistics,33058.6,Not specified,False
+2025-04-20,Marketing,Digital Ads,39493.0,Not specified,False
+2025-04-22,Sales,Commissions,24646.07,internal,False
+2025-04-23,Marketing,Events,25448.47,Q2 spend,False
+2025-04-24,Operations,Maintenance,26169.37,Not specified,False
+2025-04-24,Admin,Office Rent,17112.92,internal,False
+2025-04-26,Admin,Insurance,22954.88,Not specified,False
+2025-04-27,Sales,Commissions,21733.83,Not specified,False
+2025-04-28,Marketing,Events,39746.0,internal,False
+2025-05-01,Marketing,Events,33541.24,Q2 spend,False
+2025-05-02,Sales,Client Entertainment,16896.86,internal,False
+2025-05-04,Marketing,Content,26688.01,vendor payment,False
+2025-05-06,Admin,Salaries,17954.64,Not specified,False
+2025-05-09,R&D,Salaries,40480.37,Q2 spend,False
+2025-05-09,Operations,Logistics,17195.5,internal,False
+2025-05-11,R&D,Software Licenses,68363.57,Not specified,False
+2025-05-11,R&D,Prototyping,54899.33,Q2 spend,False
+2025-05-13,Admin,Salaries,14101.7,vendor payment,False
+2025-05-13,Marketing,Content,32074.44,internal,False
+2025-05-13,Sales,Commissions,19623.08,Not specified,False
+2025-05-14,R&D,Salaries,66949.88,vendor payment,False
+2025-05-15,R&D,Prototyping,61657.32,Not specified,False
+2025-05-18,Admin,Salaries,18209.12,internal,False
+2025-05-20,Sales,Travel,19133.8,Not specified,True
+2025-05-20,Admin,Salaries,24317.02,Not specified,False
+2025-05-20,Operations,Maintenance,25753.87,Q2 spend,False
+2025-05-21,Operations,Utilities,24381.83,vendor payment,False
+2025-05-22,Sales,Commissions,22795.13,vendor payment,False
+2025-06-01,Operations,Logistics,32692.72,Q2 spend,False
+2025-06-02,Sales,Client Entertainment,18184.0,Not specified,False
+2025-06-02,Marketing,Content,34473.54,vendor payment,False
+2025-06-03,Marketing,Events,40775.0,Q2 spend,False
+2025-06-04,Marketing,Content,32616.76,internal,False
+2025-06-06,Admin,Insurance,16025.8,Q2 spend,False
+2025-06-13,Operations,Logistics,23089.98,internal,True
+2025-06-13,R&D,Prototyping,52413.31,Q2 spend,False
+2025-06-13,Sales,Client Entertainment,17016.38,internal,False
+2025-06-15,Admin,Insurance,15309.3,Q2 spend,False
+2025-06-16,R&D,Software Licenses,57288.52,internal,False
+2025-06-16,Marketing,Events,30304.69,Q2 spend,False
+2025-06-18,Marketing,Digital Ads,33030.94,internal,False
+2025-06-20,Operations,Logistics,24053.47,Q2 spend,False
+2025-06-21,R&D,Prototyping,51962.49,internal,False
+2025-06-22,Operations,Maintenance,25538.58,Q2 spend,True
+2025-06-23,Sales,Commissions,22468.37,vendor payment,False
+2025-06-24,R&D,Salaries,57674.0,Not specified,False
+2025-06-25,Sales,Commissions,19450.37,Not specified,False
+2025-07-02,Operations,Maintenance,32894.0,vendor payment,False
+2025-07-03,Operations,Logistics,28178.42,internal,False
+2025-07-03,Marketing,Digital Ads,37088.25,vendor payment,False
+2025-07-05,Sales,Travel,14491.15,internal,False
+2025-07-07,Admin,Insurance,13524.13,vendor payment,False
+2025-07-07,R&D,Salaries,65866.97,Not specified,False
+2025-07-11,Sales,Travel,21477.0,Q3 spend,False
+2025-07-11,Operations,Maintenance,16953.61,Q3 spend,False
+2025-07-11,Sales,Client Entertainment,20594.13,Not specified,False
+2025-07-13,Admin,Office Rent,12957.63,Q3 spend,False
+2025-07-14,Marketing,Content,37857.06,Not specified,False
+2025-07-15,R&D,Prototyping,48262.23,Q3 spend,False
+2025-07-18,Operations,Logistics,33572.71,Q3 spend,False
+2025-07-18,Sales,Travel,27391.88,Q3 spend,False
+2025-07-20,Marketing,Content,24930.0,internal,False
+2025-07-20,R&D,Salaries,59521.05,Not specified,False
+2025-07-21,Marketing,Events,37194.0,Not specified,False
+2025-07-26,R&D,Salaries,62727.0,Q3 spend,False
+2025-08-06,Operations,Maintenance,26173.59,Q3 spend,False
+2025-08-07,Admin,Office Rent,12438.36,Not specified,False
+2025-08-08,Operations,Maintenance,22068.06,vendor payment,False
+2025-08-09,Marketing,Digital Ads,40254.25,Not specified,False
+2025-08-09,Sales,Travel,14377.33,Q3 spend,False
+2025-08-12,Sales,Travel,15283.0,vendor payment,False
+2025-08-14,Sales,Travel,23344.57,internal,False
+2025-08-15,Operations,Utilities,27575.25,vendor payment,False
+2025-08-16,R&D,Prototyping,39216.38,internal,False
+2025-08-17,Admin,Office Rent,13379.08,Not specified,False
+2025-08-18,Operations,Logistics,17309.58,vendor payment,False
+2025-08-19,R&D,Salaries,54135.77,Q3 spend,False
+2025-08-19,Marketing,Content,31360.05,internal,True
+2025-08-21,Admin,Salaries,24300.91,vendor payment,False
+2025-08-24,R&D,Salaries,39615.05,Not specified,False
+2025-08-25,Marketing,Events,39972.7,Not specified,False
+2025-08-26,Admin,Insurance,24393.58,Q3 spend,False
+2025-08-26,R&D,Prototyping,52187.9,Q3 spend,True
+2025-08-28,R&D,Salaries,58720.13,internal,False
+2025-09-06,Admin,Office Rent,20114.22,Not specified,False
+2025-09-07,Marketing,Events,28772.72,Not specified,False
+2025-09-10,R&D,Salaries,46867.68,Not specified,False
+2025-09-10,R&D,Salaries,51408.02,Not specified,False
+2025-09-12,Marketing,Events,23832.73,Q3 spend,False
+2025-09-15,Sales,Client Entertainment,24172.33,Q3 spend,False
+2025-09-15,Admin,Salaries,17032.0,Q3 spend,False
+2025-09-16,Operations,Maintenance,26894.27,Not specified,False
+2025-09-16,Marketing,Content,31162.49,Q3 spend,False
+2025-09-16,R&D,Salaries,65983.42,Not specified,False
+2025-09-16,R&D,Software Licenses,70584.02,Q3 spend,False
+2025-09-17,Marketing,Content,23329.02,Not specified,False
+2025-09-17,Sales,Client Entertainment,26862.96,vendor payment,False
+2025-09-18,Sales,Client Entertainment,15996.54,Not specified,False
+2025-09-18,Sales,Travel,26476.75,Not specified,False
+2025-09-20,Operations,Logistics,20711.4,Not specified,False
+2025-09-22,Admin,Salaries,20670.22,Not specified,False
+2025-09-25,Sales,Client Entertainment,17855.0,vendor payment,False
+2025-09-26,Operations,Utilities,31293.0,vendor payment,False
+2025-09-27,Operations,Maintenance,17360.83,vendor payment,False
+2025-10-01,Marketing,Events,35129.92,vendor payment,False
+2025-10-02,Marketing,Digital Ads,23935.25,Not specified,False
+2025-10-07,Admin,Office Rent,20550.68,Q4 spend,False
+2025-10-07,Operations,Utilities,23933.42,Q4 spend,False
+2025-10-08,Admin,Office Rent,22052.51,internal,False
+2025-10-09,Operations,Logistics,26312.01,Not specified,False
+2025-10-10,R&D,Software Licenses,55915.9,internal,False
+2025-10-11,R&D,Prototyping,66354.4,internal,False
+2025-10-12,R&D,Software Licenses,57105.13,vendor payment,False
+2025-10-14,Admin,Office Rent,14298.94,Not specified,False
+2025-10-15,Marketing,Events,37576.77,Not specified,False
+2025-10-18,Sales,Commissions,17164.73,Not specified,False
+2025-10-18,Marketing,Events,38276.56,internal,False
+2025-10-19,Admin,Salaries,16196.24,vendor payment,False
+2025-10-19,Marketing,Content,27735.0,Q4 spend,False
+2025-10-21,Sales,Client Entertainment,26977.81,Not specified,False
+2025-10-24,Operations,Utilities,29384.78,Not specified,False
+2025-10-24,Operations,Utilities,32734.0,internal,False
+2025-10-25,Sales,Travel,24852.0,vendor payment,False
+2025-10-26,Sales,Client Entertainment,21010.02,internal,False
+2025-10-27,Admin,Salaries,13296.39,internal,False
+2025-11-01,Sales,Travel,17273.57,Q4 spend,False
+2025-11-02,Marketing,Events,22537.1,Q4 spend,False
+2025-11-02,Sales,Commissions,23357.96,Not specified,False
+2025-11-02,Marketing,Events,41295.6,vendor payment,False
+2025-11-04,Admin,Office Rent,23985.91,vendor payment,False
+2025-11-04,Sales,Client Entertainment,16020.0,Not specified,False
+2025-11-04,R&D,Prototyping,71401.64,Not specified,False
+2025-11-05,Admin,Salaries,18178.51,Q4 spend,False
+2025-11-05,Marketing,Events,23858.8,Not specified,False
+2025-11-12,Operations,Utilities,23353.4,Not specified,False
+2025-11-17,Sales,Client Entertainment,23149.0,Q4 spend,False
+2025-11-17,R&D,Salaries,71755.2,Not specified,False
+2025-11-18,R&D,Software Licenses,40037.37,vendor payment,False
+2025-11-20,Sales,Client Entertainment,25902.48,internal,False
+2025-11-23,Admin,Office Rent,17462.0,Q4 spend,False
+2025-11-24,Admin,Office Rent,24215.02,Not specified,False
+2025-11-26,Operations,Maintenance,31636.91,Q4 spend,False
+2025-11-28,Sales,Commissions,24914.94,vendor payment,False
+2025-12-02,Marketing,Digital Ads,22337.71,Q1 spend,False
+2025-12-03,Sales,Commissions,15292.76,vendor payment,False
+2025-12-04,R&D,Software Licenses,41091.57,Not specified,False
+2025-12-04,Operations,Logistics,33773.71,Q4 spend,False
+2025-12-06,Sales,Client Entertainment,23844.67,vendor payment,False
+2025-12-06,R&D,Software Licenses,72519.0,Not specified,False
+2025-12-07,Admin,Insurance,14160.0,internal,False
+2025-12-07,Operations,Logistics,18091.34,Q4 spend,False
+2025-12-12,Marketing,Content,44374.35,Q4 spend,False
+2025-12-14,Sales,Client Entertainment,18486.56,internal,True
+2025-12-14,R&D,Salaries,63291.38,Not specified,False
+2025-12-16,Sales,Travel,21816.16,Not specified,False
+2025-12-16,R&D,Software Licenses,48254.66,internal,False
+2025-12-17,Marketing,Content,26338.52,Q4 spend,False
+2025-12-17,Marketing,Digital Ads,38664.0,Not specified,False
+2025-12-19,Marketing,Events,22668.81,Not specified,False
+2025-12-22,R&D,Software Licenses,66238.71,internal,False
+2025-12-22,Operations,Utilities,23474.02,Q4 spend,False
+2025-12-24,Admin,Salaries,20831.72,vendor payment,False
+2025-12-24,Marketing,Digital Ads,33183.97,internal,True
+2025-12-24,Admin,Office Rent,18812.09,vendor payment,False
+2025-12-25,Sales,Travel,20266.0,Not specified,False
+2025-12-25,Sales,Commissions,24637.79,Q4 spend,False

@@ -1,0 +1,875 @@
+Date,Region,Product_Line,Salesperson,Units_Sold,Unit_Price,Revenue
+23-Dec-2025,North,Services,T. Rao,38.0,504.96,19188.46
+2025-11-27,South,Services,P. Iyer,38.0,471.8,17928.26
+2025-01-02, North,Hardware,N. Verma,17.0,786.98,13379 
+19-Dec-2024,North,Hardware,V. Nair,27.0,799.53,21587.44
+2025-03-23,North,Hardware,N. Verma,44.0,834.68,36726 
+15/07/2025,South,Software,S. Khan,34.0,1181.03,40154.95
+2025-06-17,North,Hardware,A. Sharma,10.0,827.58,8276 
+07/09/2024,Nort,Hardware,P. Iyer,,807.27,21796.17
+22-May-2025,East,Software,S. Khan,48.0,1124.47,53974.36
+13-Aug-2025,WEST,Services,V. Nair,,470.46,22581.93
+2025-08-16,SOUTH,Services,K. Joshi,1.0,468.45,468.45
+04/25/2024, North,Hardware,A. Sharma,25.0,777.29,19432.16
+11/12/2025,West,Software,R. Mehta,47.0,1203.47,56563.14
+25-Feb-2025, North,Services,V. Nair,53.0,472.83,25060.1
+11/04/2025, West ,Services,V. Nair,52.0,496.3,"$25,807.76"
+11/15/2025,west,Services,V. Nair,2.0,518.36,"$1,036.72"
+03-Feb-2025,east,Hardware,V. Nair,53.0,812.08,43040.38
+10-Nov-2025, North,Software,A. Sharma,25.0,1242.64,"$31,065.94"
+20-Sep-2024, West ,Hardware,S. Khan,22.0,805.57,17722.64
+2024-03-05,West,Software,K. Joshi,34.0,1294.95,44028 
+19-Jul-2024,Nort,Software,N. Verma,26.0,1110.2,28865.32
+03/26/2024,West,Software,S. Khan,13.0,1273.63,16557.2
+2024-09-04,WEST,Software,P. Iyer,21.0,1276.74,26811.46
+2024-11-15,east,Hardware,V. Nair,31.0,753.84,23369 
+06-Oct-2025,South,Software,A. Sharma,,1158.89,30131.25
+2025-03-18,SOUTH,Software,K. Joshi,29.0,1235.63,"$35,833.23"
+18-Nov-2024,NORTH,Hardware,P. Iyer,27.0,846.31,22850.33
+2025-06-25,west,Software,R. Mehta,28.0,1149.48,32185 
+2024-09-23,east,Software,K. Joshi,18.0,1135.42,20437.59
+20-Aug-2024,SOUTH,Hardware,R. Mehta,17.0,759.62,
+15/04/2025,SOUTH,Software,R. Mehta,32.0,1153.48,36911.2
+08-Feb-2024,east,Services,P. Iyer,28.0,532.66,14914.52
+2025-02-11,west,Hardware,P. Iyer,28.0,847.11,23719.11
+03/05/2024,south,Hardware,P. Iyer,15.0,815.14,12227.05
+2024-07-21,NORTH,Services,V. Nair,35.0,533.53,"$18,673.69"
+11/02/2024,east,Hardware,K. Joshi,27.0,825.13,"$22,278.43"
+07-May-2024,North,Software,P. Iyer,41.0,1170.49,47990 
+05/26/2025,north,Software,K. Joshi,22.0,1220.26,26845.79
+12/21/2024,west,Hardware,V. Nair,21.0,776.36,16303.5
+07-Feb-2024,East,Services,T. Rao,22.0,482.29,10610.42
+02/18/2025,East,Services,A. Sharma,44.0,480.2,21128.83
+26/12/2024,east,Software,A. Sharma,,1267.05,48147.73
+27-Jan-2024,south,Software,T. Rao,20.0,1116.49,22329.8
+06-Jan-2024, West ,Services,S. Khan,14.0,504.9,7068.59
+07/03/2025,EAST,Hardware,A. Sharma,39.0,737.25,28752.78
+03/09/2025,south,Hardware,R. Mehta,38.0,791.46,30075 
+01/04/2025,east,Software,A. Sharma,23.0,1177.7,27087.07
+16/02/2024,East,Software,R. Mehta,31.0,1155.73,35827.54
+05/27/2025,North,Hardware,R. Mehta,34.0,750.33,25511.07
+08/03/2024,East,Services,A. Sharma,26.0,475.62,"$12,366.11"
+21-Aug-2024, North,Hardware,N. Verma,23.0,780.5,17951.39
+05/10/2024,West,Hardware,V. Nair,25.0,858.47,"$21,461.76"
+09-Jun-2024,EAST,Software,K. Joshi,33.0,1149.6,37936.84
+18-Feb-2024,West,Software,P. Iyer,25.0,1150.47,28761.87
+11/08/2025,SOUTH,Services,K. Joshi,27.0,495.22,"$13,370.83"
+26-Jun-2025,south,Hardware,V. Nair,17.0,805.01,13685.21
+11/17/2024,east,Services,N. Verma,,525.2,15756.13
+06/02/2025,Nort,Software,P. Iyer,17.0,1206.45,20509.68
+2025-03-10,East,Hardware,N. Verma,9999.0,800.0,7999200
+15/02/2024,South,Software,V. Nair,20.0,1191.65,23833.09
+07/04/2024,East,Services,S. Khan,29.0,524.4,15207.7
+07/10/2025,east,Software,A. Sharma,38.0,1244.7,47299 
+03/22/2025,North,Hardware,N. Verma,58.0,796.57,46201.11
+12/27/2025,West,Services,P. Iyer,26.0,504.81,"$13,125.18"
+2025-01-08,NORTH,Software,K. Joshi,37.0,1295.6,47937 
+22-Nov-2024,south,Software,P. Iyer,22.0,1229.33,27045.2
+15/04/2025,east,Services,R. Mehta,18.0,501.01,
+2024-10-04,north,Services,K. Joshi,37.0,511.29,18917.8
+17/09/2025,South,Software,N. Verma,,1270.01,25400.3
+04/07/2024,East,Software,A. Sharma,27.0,1249.34,33732.28
+06-Apr-2024,South,Services,A. Sharma,27.0,463.11,12503.88
+20-Dec-2024,Nort,Software,T. Rao,35.0,1287.18,45051.46
+17/04/2024,West,Software,S. Khan,48.0,1230.76,59076.38
+22-Feb-2025,SOUTH,Hardware,V. Nair,44.0,769.11,33840.93
+01/17/2025, South,Hardware,A. Sharma,33.0,836.65,27609.52
+08/12/2025,North,Hardware,V. Nair,35.0,828.34,28991.97
+20/10/2024,EAST,Services,N. Verma,12.0,533.48,6401.72
+04/21/2024,EAST,Hardware,P. Iyer,37.0,802.09,29677.2
+2024-06-15,North,Software,A. Sharma,-5.0,1200.0,-6000
+07/05/2024,east,Hardware,T. Rao,27.0,802.6,21670.18
+2025-06-15,SOUTH,Hardware,S. Khan,18.0,838.79,15098.17
+2024-07-10, North,Software,N. Verma,,1157.71,"$15,050.29"
+2024-11-04,east,Services,K. Joshi,17.0,532.05,9044.78
+03/15/2025,WEST,Services,R. Mehta,39.0,518.53,20222.56
+12/17/2024,Nort,Hardware,N. Verma,24.0,739.99,17759.79
+04/20/2025,South,Software,T. Rao,25.0,1109.89,27747.13
+26/07/2025,North,Software,A. Sharma,46.0,1208.97,"$55,612.43"
+11/07/2025,west,Software,K. Joshi,31.0,1220.83,37845.71
+2025-07-12,Nort,Hardware,N. Verma,27.0,754.15,20361.97
+2024-05-06,NORTH,Services,V. Nair,37.0,524.08,"$19,390.81"
+14-Apr-2024,East,Hardware,T. Rao,34.0,805.2,"$27,376.84"
+01/13/2025,East,Software,P. Iyer,54.0,1137.89,
+21/08/2024, North,Hardware,V. Nair,43.0,781.57,33607.38
+20-Jan-2024,Nort,Services,S. Khan,34.0,490.6,16680.3
+2025-12-14,Nort,Services,R. Mehta,24.0,466.91,"$11,205.94"
+2025-05-21,WEST,Hardware,K. Joshi,48.0,808.12,38789.77
+05/03/2024, North,Services,R. Mehta,43.0,514.17,22109.46
+28-Oct-2025, North,Hardware,T. Rao,42.0,813.04,34147.72
+04-Mar-2024,south,Hardware,N. Verma,,844.92,"$29,572.16"
+2025-11-14,EAST,Hardware,A. Sharma,19.0,751.15,14271.79
+11/11/2025,east,Software,N. Verma,36.0,1116.01,"$40,176.29"
+2025-10-22,WEST,Software,K. Joshi,28.0,1273.24,
+2025-03-09,north,Services,R. Mehta,36.0,474.84,17094 
+07/08/2025,east,Software,P. Iyer,31.0,1115.55,34582 
+04-Apr-2025, North,Services,T. Rao,14.0,466.52,6531.31
+09/17/2024,west,Services,S. Khan,35.0,518.44,18145.54
+09/12/2025,East,Software,N. Verma,35.0,1147.66,"$40,168.19"
+2025-04-09,west,Hardware,K. Joshi,34.0,737.16,25063.3
+01/08/2025,east,Hardware,P. Iyer,36.0,812.45,29248.24
+2025-11-20,south,Hardware,V. Nair,23.0,777.23,17876.29
+2025-06-14,south,Services,T. Rao,33.0,493.08,16271.77
+25/05/2024,east,Services,V. Nair,20.0,490.22,9804.37
+17-Jan-2025,South,Software,R. Mehta,23.0,1217.11,"$27,993.50"
+04/09/2024, North,Hardware,A. Sharma,39.0,806.76,31463.68
+2025-08-28,NORTH,Services,A. Sharma,26.0,492.24,12798.2
+2025-01-22,north,Software,P. Iyer,45.0,1257.37,56581.49
+2025-05-09,NORTH,Services,N. Verma,32.0,511.2,"$16,358.41"
+25/03/2025,WEST,Hardware,A. Sharma,49.0,814.37,39904.08
+2025-11-24, West ,Services,V. Nair,29.0,521.24,15115.99
+18/01/2025, West ,Hardware,V. Nair,14.0,845.08,"$11,831.13"
+2024-05-22,south,Software,P. Iyer,20.0,1208.76,24175.17
+09/13/2024,SOUTH,Services,A. Sharma,16.0,534.36,8549.8
+16-Jun-2025, North,Hardware,P. Iyer,51.0,791.15,40349 
+2025-09-20,south,Software,V. Nair,23.0,1199.87,27597 
+17/12/2024,EAST,Services,S. Khan,35.0,462.72,"$16,195.05"
+12-Sep-2024,South,Software,R. Mehta,26.0,1133.64,29474.58
+17-May-2024, West ,Services,V. Nair,29.0,508.2,14737.66
+25/02/2024,south,Hardware,K. Joshi,22.0,751.63,16535.8
+13-Jun-2025,East,Software,S. Khan,28.0,1257.56,35211.62
+2024-08-28,west,Services,K. Joshi,21.0,472.85,9929.94
+26/10/2024,East,Software,V. Nair,19.0,1139.77,"$21,655.70"
+11/05/2024,South,Software,R. Mehta,20.0,1150.69,23013.78
+2025-12-06,EAST,Hardware,P. Iyer,20.0,757.22,15144.38
+23/02/2025,east,Services,R. Mehta,24.0,465.25,11166.0
+08/01/2024, South,Hardware,K. Joshi,21.0,792.34,
+06-May-2024,EAST,Software,N. Verma,27.0,1185.31,32003.27
+23/12/2025,NORTH,Software,K. Joshi,37.0,1154.25,42707.16
+01/08/2025,south,Services,N. Verma,24.0,484.95,11638.69
+11/08/2025,east,Software,S. Khan,35.0,1244.85,"$43,569.90"
+03/06/2025,south,Software,P. Iyer,,1116.33,30140.86
+05/27/2025,east,Services,P. Iyer,35.0,521.22,18242.53
+28-Sep-2025, North,Software,N. Verma,37.0,1251.71,46313.14
+01/01/2025,South,Services,A. Sharma,20.0,508.06,10161.28
+08/22/2024,east,Hardware,V. Nair,27.0,843.61,22777.49
+03/16/2025, West ,Software,A. Sharma,22.0,1236.38,27200.3
+04/12/2024,WEST,Services,T. Rao,23.0,520.63,11974.44
+2024-02-03,EAST,Software,S. Khan,22.0,1146.0,25212.06
+26/07/2025,West,Services,V. Nair,21.0,495.78,"$10,411.30"
+12/18/2025,East,Hardware,T. Rao,2.0,857.05,1714 
+12/10/2025,north,Software,P. Iyer,35.0,1151.42,40299.7
+06/08/2025,NORTH,Services,N. Verma,33.0,534.16,17627.37
+2024-01-03,East,Software,P. Iyer,33.0,1204.0,39732.01
+11/16/2025,East,Software,R. Mehta,21.0,1175.31,24681.57
+07/07/2025,EAST,Hardware,N. Verma,25.0,790.1,19753 
+2024-07-21,east,Hardware,K. Joshi,,806.64,27425.9
+2025-04-21, West ,Services,N. Verma,20.0,526.31,10526.21
+13/06/2024,Nort,Hardware,P. Iyer,45.0,746.77,33604.46
+17-Jul-2025, South,Services,N. Verma,30.0,507.42,15223 
+2024-08-11,East,Software,P. Iyer,16.0,1150.55,18409 
+05/01/2025, West ,Hardware,N. Verma,30.0,741.68,22250.41
+11/08/2024, West ,Hardware,T. Rao,24.0,736.96,"$17,687.15"
+27/05/2024,NORTH,Hardware,S. Khan,51.0,817.29,41681.89
+13-Feb-2024, South,Hardware,N. Verma,23.0,818.9,18834.8
+10/08/2025,South,Hardware,A. Sharma,26.0,841.63,21882.27
+23/04/2025,north,Hardware,N. Verma,39.0,807.09,31476.37
+09-Dec-2024,south,Services,N. Verma,23.0,523.2,12033.62
+04-Mar-2024,south,Hardware,N. Verma,,844.92,"$29,572.16"
+01/12/2025,WEST,Hardware,K. Joshi,31.0,855.24,26512.55
+2025-05-07,West,Software,K. Joshi,40.0,1257.18,50287.21
+22/05/2025,South,Software,K. Joshi,35.0,1164.7,40764.57
+2024-02-09,West,Hardware,K. Joshi,43.0,804.58,34596.9
+2025-06-26, South,Software,R. Mehta,14.0,1135.94,15903.1
+2024-01-13,Nort,Services,N. Verma,31.0,478.62,14837.27
+2025-06-23,SOUTH,Services,A. Sharma,25.0,514.49,12862.24
+07/16/2025, South,Software,A. Sharma,39.0,1174.46,"$45,803.77"
+09/16/2025,south,Services,V. Nair,27.0,524.71,14167.19
+12/16/2024,west,Software,N. Verma,27.0,1256.71,33931.05
+08-Nov-2024,SOUTH,Hardware,R. Mehta,10.0,747.13,7471.26
+2025-08-06,NORTH,Software,V. Nair,31.0,1294.49,"$40,129.32"
+2025-05-10,East,Hardware,V. Nair,20.0,863.92,17278.5
+02/19/2025,SOUTH,Software,P. Iyer,25.0,1246.75,31169 
+21-Nov-2025,South,Services,S. Khan,24.0,522.79,12547.0
+14/11/2024,WEST,Hardware,T. Rao,19.0,768.09,14593.78
+04/02/2024,WEST,Software,N. Verma,40.0,1149.63,45985.06
+14/08/2025, North,Hardware,V. Nair,32.0,816.38,26124.08
+25-Jul-2024,West,Services,V. Nair,21.0,487.33,10233.83
+23-Feb-2024,west,Software,N. Verma,37.0,1243.82,46021.25
+10/10/2024,EAST,Software,V. Nair,14.0,1147.66,
+20-May-2025,EAST,Software,A. Sharma,44.0,1230.51,54142.26
+01/05/2025, South,Services,T. Rao,38.0,474.17,18018.54
+21/02/2025,South,Services,P. Iyer,23.0,494.58,"$11,375.32"
+07/11/2024,north,Services,V. Nair,36.0,502.13,"$18,076.55"
+28-Jul-2025,East,Services,A. Sharma,28.0,527.36,
+2024-07-20,WEST,Software,P. Iyer,27.0,1254.46,33870.46
+12/06/2024,SOUTH,Hardware,T. Rao,33.0,811.55,26781.13
+17/05/2025,west,Software,T. Rao,34.0,1105.11,37573.59
+06-Oct-2024, North,Software,P. Iyer,30.0,1133.12,33993.65
+22-Aug-2025,East,Software,K. Joshi,29.0,1104.06,32018 
+11/09/2025,North,Hardware,V. Nair,21.0,810.51,17020.81
+05/09/2024,west,Software,P. Iyer,29.0,1188.24,34458.93
+12/19/2025,Nort,Services,N. Verma,22.0,521.75,11478.47
+02/24/2024,south,Services,S. Khan,29.0,525.44,15237.79
+06/26/2024, South,Services,P. Iyer,16.0,486.42,7782.72
+23/03/2025,east,Software,T. Rao,36.0,1247.84,44922 
+26/01/2025,south,Software,R. Mehta,34.0,1241.39,42207.13
+02/16/2025,North,Services,V. Nair,,468.47,13585.54
+05-Jun-2025,East,Software,A. Sharma,21.0,1139.56,23930.84
+08/03/2025,West,Software,P. Iyer,24.0,1123.4,"$26,961.62"
+2024-06-15, South,Services,A. Sharma,19.0,505.72,9608.64
+13-Mar-2025,east,Software,V. Nair,38.0,1132.02,43016.65
+26/11/2025,South,Software,P. Iyer,35.0,1215.36,42537.49
+2024-10-16,south,Software,P. Iyer,16.0,1138.87,18221.87
+14-Aug-2024,West,Hardware,K. Joshi,8.0,855.51,"$6,844.10"
+19/12/2024,East,Hardware,A. Sharma,29.0,863.92,25053.6
+01-May-2025,east,Hardware,P. Iyer,29.0,808.58,23448.76
+08/22/2024,EAST,Services,N. Verma,20.0,507.49,"$10,149.75"
+18/04/2025,south,Hardware,V. Nair,15.0,741.13,11117.01
+2025-01-24,East,Services,K. Joshi,27.0,520.66,14057.8
+06/26/2025,EAST,Services,T. Rao,35.0,473.98,16589.37
+28/08/2024,EAST,Software,K. Joshi,27.0,1202.24,"$32,460.54"
+22-Nov-2025, West ,Services,K. Joshi,19.0,520.11,9882.09
+2025-12-05,South,Software,S. Khan,29.0,1283.87,37232.23
+26/03/2024, North,Hardware,A. Sharma,31.0,820.48,25435 
+03-Oct-2024,south,Hardware,R. Mehta,18.0,811.9,14614.19
+01/13/2025,west,Software,S. Khan,38.0,1207.1,45869.77
+24-Apr-2024,EAST,Services,V. Nair,28.0,494.68,13851.09
+05/08/2025,EAST,Hardware,R. Mehta,42.0,836.15,35118.1
+15-Jun-2025, West ,Software,R. Mehta,39.0,1253.86,48900.58
+04/10/2024, North,Hardware,S. Khan,23.0,844.63,19426.48
+2024-01-28,EAST,Hardware,R. Mehta,20.0,781.66,15633.29
+09/01/2025,North,Software,K. Joshi,17.0,1174.61,"$19,968.37"
+08-May-2025,EAST,Software,R. Mehta,,1145.41,49253 
+26/09/2024,SOUTH,Software,V. Nair,10.0,1168.63,11686.28
+2024-12-06, West ,Software,V. Nair,38.0,1196.36,
+11/22/2025,north,Software,R. Mehta,,1132.59,20386.56
+2025-10-04,WEST,Hardware,R. Mehta,22.0,762.12,16766.56
+25/12/2025, West ,Services,R. Mehta,28.0,535.73,15000 
+14/03/2025,SOUTH,Services,T. Rao,37.0,528.81,19565.96
+12-Aug-2024,South,Services,N. Verma,21.0,520.8,10936.73
+13/11/2025, West ,Hardware,S. Khan,32.0,816.79,26137.27
+07-Nov-2024,WEST,Hardware,R. Mehta,47.0,843.28,39634.05
+07/08/2024,South,Services,T. Rao,20.0,470.33,9406.66
+2024-08-01, North,Software,K. Joshi,32.0,1276.18,40837.87
+01-Dec-2024,NORTH,Hardware,R. Mehta,41.0,769.57,31552.36
+03/04/2024,west,Software,V. Nair,28.0,1247.56,34931.74
+18-Dec-2024, South,Hardware,K. Joshi,30.0,770.83,23125.04
+06/21/2024,EAST,Hardware,A. Sharma,32.0,764.62,
+01/20/2024,EAST,Hardware,N. Verma,14.0,842.08,11789.1
+28-Jun-2024,EAST,Hardware,K. Joshi,36.0,783.98,28223.4
+2024-09-21,north,Hardware,V. Nair,13.0,834.5,10848.44
+19/07/2025, West ,Hardware,N. Verma,29.0,765.1,22187.95
+2025-08-06,Nort,Services,R. Mehta,21.0,538.05,11299.03
+07/12/2025,EAST,Services,R. Mehta,21.0,520.42,10928.85
+11/04/2024, West ,Software,S. Khan,18.0,1134.04,20412.65
+23/11/2024,NORTH,Services,S. Khan,27.0,520.26,"$14,047.01"
+2025-05-28, North,Software,T. Rao,33.0,1152.49,38032.02
+07/08/2024, South,Services,S. Khan,26.0,478.89,12451.12
+2025-05-27, South,Hardware,P. Iyer,,752.09,24067.04
+19/03/2024, North,Software,P. Iyer,43.0,1259.42,"$54,155.24"
+16-May-2024,South,Services,S. Khan,21.0,461.86,9699.1
+04/25/2024,SOUTH,Software,K. Joshi,30.0,1180.18,35405.47
+2024-08-13,East,Services,S. Khan,31.0,499.88,15496.14
+11/12/2025,West,Software,R. Mehta,47.0,1203.47,56563.14
+2024-11-03,East,Software,V. Nair,20.0,1269.33,25386.5
+01/10/2025,west,Hardware,V. Nair,30.0,830.11,24903 
+2024-01-02,North,Software,S. Khan,22.0,1192.18,26228 
+2024-07-20,West,Software,T. Rao,36.0,1130.18,40687 
+23/04/2024,East,Software,N. Verma,11.0,1156.14,12717.5
+04/12/2025, West ,Services,T. Rao,17.0,509.37,8659.32
+10/28/2025,Nort,Services,N. Verma,24.0,490.08,11761.91
+05/06/2024, West ,Hardware,N. Verma,41.0,853.15,34979.25
+24/10/2025,East,Software,A. Sharma,27.0,1208.11,32618.96
+05-Dec-2024, North,Software,V. Nair,47.0,1242.53,"$58,399.11"
+23-Feb-2024,west,Software,N. Verma,37.0,1243.82,46021.25
+14-Dec-2024,EAST,Services,V. Nair,29.0,515.79,"$14,958.02"
+03/09/2025,SOUTH,Hardware,V. Nair,13.0,862.0,11205.96
+20-Nov-2024, North,Software,S. Khan,42.0,1241.1,"$52,126.17"
+28/05/2025,West,Hardware,S. Khan,50.0,784.69,"$39,234.69"
+2024-11-14,east,Software,N. Verma,35.0,1173.71,
+01/05/2025, South,Software,R. Mehta,37.0,1191.31,"$44,078.47"
+2024-08-17, West ,Services,N. Verma,19.0,474.93,9023.58
+16-Jul-2025,south,Services,P. Iyer,31.0,475.23,"$14,732.01"
+23-Jun-2024,Nort,Software,N. Verma,30.0,1126.48,33794.31
+2024-02-08,NORTH,Software,A. Sharma,43.0,1252.03,
+06/10/2024,WEST,Services,V. Nair,8.0,506.69,4053.54
+07/05/2024,West,Services,R. Mehta,16.0,506.37,
+2024-05-10,south,Software,R. Mehta,42.0,1284.76,53959.97
+22-Jul-2024, South,Services,T. Rao,28.0,527.97,"$14,783.21"
+25/12/2025, West ,Services,R. Mehta,28.0,535.73,15000 
+12/04/2025,East,Software,K. Joshi,26.0,1235.28,32117.3
+03/11/2025,West,Hardware,A. Sharma,54.0,814.46,"$43,980.67"
+14-Sep-2024,East,Hardware,T. Rao,28.0,852.21,23861.79
+15-Nov-2025,North,Services,T. Rao,30.0,491.01,14730.42
+11/04/2025,EAST,Hardware,A. Sharma,46.0,836.56,"$38,481.92"
+02/23/2025,West,Hardware,N. Verma,30.0,859.29,25779 
+18/12/2025,north,Hardware,S. Khan,26.0,793.57,20632.73
+11/24/2024, South,Software,K. Joshi,30.0,1148.37,34450.99
+07-Dec-2025,east,Services,T. Rao,27.0,492.94,13309.41
+08-Jun-2024,East,Services,R. Mehta,23.0,524.17,12055.88
+08-Jul-2024,West,Hardware,P. Iyer,25.0,861.44,21536.1
+06/09/2025,East,Hardware,S. Khan,27.0,799.42,21584.28
+19/02/2024,EAST,Software,A. Sharma,23.0,1211.16,27856.58
+10/20/2024,East,Services,V. Nair,27.0,473.24,12777.51
+19/03/2024, West ,Software,V. Nair,45.0,1112.37,50056.74
+05/24/2024,NORTH,Hardware,N. Verma,40.0,791.53,31661.32
+26/12/2025,SOUTH,Software,N. Verma,33.0,1114.03,"$36,763.11"
+2025-10-06, North,Services,T. Rao,28.0,534.27,14959.43
+12-Sep-2025,East,Software,N. Verma,27.0,1157.64,31256.24
+2025-02-24, North,Hardware,S. Khan,62.0,848.46,52604.81
+25-Apr-2024,south,Services,R. Mehta,27.0,480.02,12960.54
+2025-09-16,WEST,Software,N. Verma,19.0,1252.73,23801.94
+18-Feb-2024,EAST,Services,A. Sharma,23.0,499.16,11480.59
+11/07/2025,South,Services,N. Verma,16.0,496.55,"$7,944.78"
+2024-10-07,East,Software,A. Sharma,20.0,1264.8,25295.96
+2024-01-20,Nort,Software,S. Khan,30.0,1168.07,35042.16
+21-Feb-2024,east,Hardware,T. Rao,21.0,863.71,18137.93
+07/24/2024,EAST,Hardware,P. Iyer,18.0,834.86,15027.42
+21-Dec-2024,west,Services,A. Sharma,31.0,501.61,15550.02
+03/18/2024,west,Hardware,V. Nair,38.0,859.34,32655.05
+2024-07-16,East,Software,S. Khan,22.0,1113.0,24486.09
+26/07/2025,South,Hardware,K. Joshi,23.0,744.65,17127.05
+2025-02-06,East,Hardware,P. Iyer,,796.62,31865 
+2024-02-02,SOUTH,Services,A. Sharma,3.0,477.77,"$1,433.31"
+02-Jan-2024, South,Services,N. Verma,,491.28,"$13,264.69"
+05-Sep-2024,West,Services,V. Nair,17.0,530.29,9014.94
+16-May-2024,South,Services,S. Khan,21.0,461.86,9699.1
+25/05/2025,south,Services,R. Mehta,33.0,513.81,16955.67
+2024-08-03, South,Software,R. Mehta,22.0,1134.14,24951.07
+12/08/2024,South,Software,T. Rao,34.0,1176.44,39998.92
+2025-09-19,North,Software,R. Mehta,29.0,1183.51,34321.87
+09/09/2025, West ,Services,K. Joshi,26.0,483.64,12574.53
+2024-01-18,WEST,Hardware,V. Nair,30.0,853.11,"$25,593.45"
+28-Jun-2025,SOUTH,Software,T. Rao,26.0,1222.53,"$31,785.82"
+12/12/2025,west,Software,S. Khan,43.0,1125.49,48396.14
+12/04/2024,South,Hardware,A. Sharma,,748.03,23936.95
+2025-11-02,north,Hardware,P. Iyer,15.0,736.41,11046.18
+04/03/2024,South,Hardware,A. Sharma,23.0,784.07,18033.72
+22/04/2025,north,Software,P. Iyer,62.0,1196.02,74153.34
+26/08/2025,west,Hardware,A. Sharma,29.0,840.19,24365.46
+24-Jan-2025,WEST,Software,S. Khan,50.0,1272.47,63623.62
+14/01/2024,east,Services,A. Sharma,23.0,538.95,12395.87
+2024-09-18,West,Services,N. Verma,,499.63,"$13,989.75"
+02/17/2025,SOUTH,Services,A. Sharma,26.0,474.36,12333.35
+12-Mar-2025,south,Hardware,V. Nair,29.0,823.1,23869.85
+2024-06-22, West ,Hardware,N. Verma,20.0,778.96,15579.29
+23/02/2025, North,Hardware,S. Khan,,844.87,38864.23
+16-May-2025,NORTH,Hardware,N. Verma,19.0,820.97,15598.37
+11/16/2025,south,Hardware,K. Joshi,42.0,812.72,34134.21
+2025-08-14,SOUTH,Services,V. Nair,27.0,494.6,13354 
+2025-09-20,East,Hardware,N. Verma,34.0,749.53,25483.98
+06/08/2025,east,Software,A. Sharma,24.0,1256.33,30152.02
+03/11/2024,south,Services,P. Iyer,25.0,493.71,12342.85
+21-Sep-2024,north,Services,V. Nair,19.0,518.9,"$9,859.10"
+12/07/2025,south,Hardware,T. Rao,31.0,859.82,26654.47
+18-Nov-2024, North,Services,P. Iyer,28.0,524.06,14673.68
+24-Jan-2024,west,Software,R. Mehta,33.0,1243.97,41050.99
+10/07/2024,Nort,Hardware,T. Rao,38.0,852.6,32399 
+2025-10-25,south,Software,K. Joshi,23.0,1248.97,28726.27
+2025-09-23,east,Software,A. Sharma,25.0,1253.98,31349.62
+01/26/2024,EAST,Hardware,R. Mehta,11.0,777.64,8554.07
+10/22/2024,West,Hardware,P. Iyer,23.0,746.92,"$17,179.27"
+18/05/2025,WEST,Software,R. Mehta,,1208.54,38673.34
+19/05/2025,Nort,Hardware,V. Nair,53.0,839.13,44473.67
+2024-05-06, South,Services,V. Nair,23.0,527.59,12134.57
+28/10/2025,north,Services,S. Khan,34.0,504.01,17136.25
+06/21/2025,East,Hardware,A. Sharma,31.0,840.86,26066.54
+19/08/2025,north,Services,V. Nair,52.0,523.2,"$27,206.53"
+2025-06-28,West,Hardware,P. Iyer,25.0,839.62,20990.5
+2024-12-26,WEST,Hardware,P. Iyer,43.0,776.8,
+11/28/2025,east,Services,V. Nair,35.0,506.92,17742.14
+10/21/2025,NORTH,Software,N. Verma,46.0,1106.0,50876.1
+2024-08-07,east,Services,K. Joshi,17.0,531.24,"$9,031.12"
+03/20/2024,SOUTH,Hardware,T. Rao,33.0,783.65,25860.52
+28-Feb-2025,North,Software,S. Khan,39.0,1275.74,"$49,753.87"
+2025-02-28,West,Software,S. Khan,33.0,1135.42,37469 
+18-Apr-2025,East,Hardware,V. Nair,18.0,816.84,14703.11
+08/02/2024,North,Software,R. Mehta,71.0,1186.09,84212.24
+2025-04-12,east,Services,R. Mehta,,467.79,14969.33
+12-Oct-2024,East,Services,K. Joshi,11.0,533.84,"$5,872.21"
+20-Jan-2024,Nort,Services,S. Khan,34.0,490.6,16680.3
+01/18/2025, West ,Services,P. Iyer,19.0,517.87,9839.6
+01-Oct-2024,south,Software,K. Joshi,13.0,1278.42,16619 
+2024-01-19,West,Services,V. Nair,25.0,513.51,12837.68
+09/24/2025,NORTH,Services,N. Verma,21.0,503.84,10580.57
+08/22/2025,EAST,Services,S. Khan,34.0,473.65,16104.21
+15-Nov-2024,West,Services,P. Iyer,30.0,463.76,13912.72
+15-Sep-2024,NORTH,Services,A. Sharma,33.0,502.39,16578.78
+19-Jul-2025,EAST,Software,T. Rao,33.0,1137.66,37542.72
+2025-01-12,East,Software,K. Joshi,24.0,1253.68,30088.33
+2025-11-06, North,Services,K. Joshi,30.0,492.19,14765.59
+21/05/2025, South,Services,V. Nair,,515.41,13916.07
+22-Nov-2025,South,Services,K. Joshi,22.0,516.61,11365.52
+11/27/2024,WEST,Hardware,A. Sharma,19.0,829.72,15764.67
+19-Dec-2025,East,Hardware,T. Rao,34.0,746.46,25379.67
+02/18/2025,East,Software,A. Sharma,34.0,1117.02,37978.84
+03/10/2024,EAST,Hardware,A. Sharma,39.0,801.13,31244.0
+16-Jul-2024,SOUTH,Hardware,R. Mehta,31.0,808.84,25074.12
+2024-10-18, South,Hardware,V. Nair,32.0,814.71,"$26,070.84"
+2025-09-25,east,Hardware,P. Iyer,8.0,849.84,6798.74
+09-Apr-2024,WEST,Software,N. Verma,27.0,1152.05,31105.26
+04-Nov-2024,NORTH,Software,V. Nair,34.0,1160.46,39456 
+02/14/2024,North,Services,R. Mehta,23.0,476.24,"$10,953.63"
+04-Jan-2024,NORTH,Hardware,N. Verma,12.0,773.28,9279.33
+24/03/2025,WEST,Services,N. Verma,36.0,525.38,18913.82
+12-Feb-2025,NORTH,Services,T. Rao,24.0,534.41,12825.77
+2025-08-24,north,Software,T. Rao,15.0,1203.01,18045.16
+02/06/2024,SOUTH,Services,R. Mehta,30.0,494.76,14842.68
+21/04/2025,east,Services,A. Sharma,48.0,493.04,
+04/19/2024, South,Services,S. Khan,29.0,486.13,"$14,097.83"
+03/02/2024,NORTH,Hardware,V. Nair,35.0,796.85,27890 
+09/19/2024, West ,Services,N. Verma,6.0,486.63,2919.75
+16/10/2025,west,Hardware,N. Verma,43.0,814.85,35038.38
+12/03/2025,West,Software,K. Joshi,41.0,1124.08,46087.16
+07-May-2024,west,Services,N. Verma,15.0,535.7,8035.43
+09/17/2024, South,Software,A. Sharma,39.0,1113.95,43444.05
+10/09/2025,EAST,Services,P. Iyer,25.0,479.73,11993 
+08/04/2024, North,Software,R. Mehta,46.0,1137.09,52305.93
+13-Aug-2025,East,Software,V. Nair,27.0,1174.04,"$31,699.11"
+20/06/2024,north,Software,N. Verma,31.0,1115.05,34566.59
+26/03/2025, West ,Services,T. Rao,,496.19,22328.35
+06/13/2025,west,Services,R. Mehta,35.0,467.66,16368.0
+14-Aug-2024, North,Hardware,K. Joshi,,850.46,41672.53
+14-Feb-2024,east,Software,S. Khan,,1152.75,25360.54
+01/12/2025,WEST,Hardware,K. Joshi,31.0,855.24,26512.55
+2024-03-12,NORTH,Software,S. Khan,24.0,1170.94,28102.65
+10/13/2025, South,Software,K. Joshi,26.0,1192.42,"$31,003.01"
+01-May-2024, North,Services,V. Nair,34.0,509.27,17315.12
+03/07/2024,EAST,Hardware,T. Rao,17.0,811.5,13795.56
+16-May-2024, West ,Software,T. Rao,36.0,1178.73,42434.16
+12/21/2024,north,Services,S. Khan,,487.55,"$13,651.42"
+07/11/2024,north,Services,V. Nair,36.0,502.13,"$18,076.55"
+2024-05-27, West ,Services,K. Joshi,21.0,467.34,"$9,814.06"
+2024-10-14, North,Software,T. Rao,36.0,1110.44,39976 
+21-Nov-2024,south,Hardware,N. Verma,16.0,817.05,13072.88
+10/11/2024,south,Hardware,T. Rao,21.0,813.21,17077.39
+22-Mar-2024,East,Services,S. Khan,37.0,500.21,18507.81
+13-Oct-2024,SOUTH,Hardware,A. Sharma,19.0,828.94,15749.86
+26-Dec-2024,west,Services,P. Iyer,39.0,493.4,19242.62
+2024-12-21,West,Software,S. Khan,42.0,1227.75,51565.62
+2025-05-25,East,Services,R. Mehta,23.0,534.05,"$12,283.24"
+13-Oct-2025,south,Services,R. Mehta,24.0,518.24,12437.66
+27/10/2025,NORTH,Software,R. Mehta,23.0,1117.3,25697.83
+11/03/2024, West ,Software,S. Khan,30.0,1229.07,36872 
+12/25/2024,South,Hardware,P. Iyer,38.0,840.85,31952.11
+08/20/2024,North,Hardware,R. Mehta,37.0,740.07,27382.63
+23-Mar-2024,EAST,Software,P. Iyer,25.0,1174.36,29359 
+03/07/2024,south,Hardware,K. Joshi,23.0,804.4,18501.12
+2024-10-01,North,Services,N. Verma,40.0,471.99,18880 
+21-Nov-2024,north,Software,R. Mehta,26.0,1224.0,"$31,823.88"
+05/23/2024,West,Services,A. Sharma,32.0,522.5,16720.12
+2025-08-04,NORTH,Services,P. Iyer,29.0,473.88,13742.58
+09/22/2024,SOUTH,Services,N. Verma,,474.5,7591.98
+2025-01-19,NORTH,Hardware,T. Rao,28.0,797.41,22327.54
+23/07/2025,East,Services,T. Rao,35.0,501.68,17558.68
+08/04/2024,South,Hardware,P. Iyer,22.0,795.6,17503 
+2024-04-16,south,Services,V. Nair,27.0,538.55,14540.78
+2024-05-08,EAST,Hardware,N. Verma,26.0,790.91,20563.69
+2025-06-19, North,Software,V. Nair,20.0,1215.39,24307.86
+12/07/2024,Nort,Software,A. Sharma,31.0,1279.78,"$39,673.14"
+10-Oct-2025, South,Services,T. Rao,27.0,467.35,12618.44
+14/12/2024, South,Software,S. Khan,31.0,1192.26,36960.02
+18-Dec-2024,east,Software,R. Mehta,45.0,1244.59,56006.42
+2024-12-23,east,Software,V. Nair,27.0,1146.47,30954.75
+09/17/2025,West,Software,A. Sharma,38.0,1106.32,42040.34
+11/15/2025,East,Software,V. Nair,35.0,1161.49,40652.26
+14-May-2024,EAST,Hardware,N. Verma,33.0,845.88,"$27,913.94"
+2024-10-22,SOUTH,Software,R. Mehta,9.0,1192.71,10734.35
+13-Apr-2024,south,Software,V. Nair,16.0,1117.62,17881.93
+21/05/2024,east,Software,P. Iyer,32.0,1209.21,"$38,694.74"
+14/05/2024, South,Software,V. Nair,28.0,1277.83,35779.17
+22-Feb-2025,West,Hardware,P. Iyer,45.0,834.92,37571.46
+02/21/2025, South,Hardware,P. Iyer,32.0,760.72,24343.07
+22/07/2025,east,Software,A. Sharma,43.0,1193.32,51312.74
+15/11/2024,east,Hardware,P. Iyer,33.0,838.38,27666.59
+12-Jan-2024,west,Hardware,A. Sharma,33.0,844.8,27879 
+2024-11-12,West,Software,N. Verma,12.0,1263.31,15159.73
+2025-04-11,south,Software,N. Verma,40.0,1243.62,
+24-Jan-2024,EAST,Software,K. Joshi,8.0,1281.92,10255.35
+02/08/2025,south,Hardware,V. Nair,21.0,736.14,15459.01
+14/04/2024, North,Services,P. Iyer,38.0,500.91,"$19,034.48"
+10/19/2025,north,Services,T. Rao,21.0,481.9,10119.97
+2024-01-21,North,Software,N. Verma,26.0,1253.7,32596 
+03/07/2025,South,Services,P. Iyer,18.0,498.4,8971.11
+28-Sep-2025,WEST,Software,N. Verma,18.0,1137.43,20474 
+18/12/2025,south,Services,N. Verma,27.0,469.13,12666.45
+07/08/2025,North,Software,T. Rao,,1267.47,50698.94
+13/07/2025, South,Hardware,S. Khan,20.0,802.44,16048.79
+07/19/2025,West,Services,P. Iyer,14.0,504.3,7060.26
+15-Aug-2024,East,Software,T. Rao,22.0,1206.26,26537.78
+18-Dec-2025,West,Software,T. Rao,10.0,1271.45,12714.5
+2024-10-01,North,Services,N. Verma,40.0,471.99,18880 
+22-Sep-2025,WEST,Software,N. Verma,15.0,1171.14,17567.15
+16/04/2024, West ,Hardware,V. Nair,34.0,817.7,27801.75
+15-Nov-2025,east,Services,A. Sharma,16.0,473.22,7571.58
+01/23/2024,north,Hardware,V. Nair,27.0,759.27,20500.39
+04/27/2025,east,Software,P. Iyer,38.0,1294.49,"$49,190.60"
+24-Oct-2024,south,Services,A. Sharma,23.0,472.2,10860.67
+02-Oct-2024,east,Hardware,R. Mehta,22.0,838.77,18452.84
+03/12/2025, North,Hardware,P. Iyer,24.0,846.64,20319.31
+01/01/2025,East,Services,R. Mehta,19.0,515.68,"$9,797.95"
+03/15/2025,South,Software,A. Sharma,20.0,1128.04,"$22,560.71"
+26/10/2024,West,Hardware,P. Iyer,10.0,820.93,8209.33
+07-Sep-2024,east,Services,S. Khan,13.0,530.18,6892 
+09-Mar-2024, South,Hardware,T. Rao,24.0,849.63,20391.23
+08/18/2025,south,Hardware,A. Sharma,23.0,821.29,18889.61
+23/03/2025, North,Services,T. Rao,46.0,502.43,23111.7
+18-Jan-2024,EAST,Services,T. Rao,29.0,465.96,"$13,512.96"
+20/04/2025,WEST,Software,N. Verma,39.0,1153.56,44988.9
+2024-07-18, South,Hardware,T. Rao,,828.94,19065.7
+25/07/2025,north,Software,S. Khan,51.0,1148.53,
+2024-10-25,west,Services,T. Rao,16.0,494.14,7906.29
+05/08/2025,South,Software,A. Sharma,32.0,1202.99,38495.82
+2024-05-08,EAST,Hardware,N. Verma,26.0,790.91,20563.69
+05-Sep-2024,east,Software,K. Joshi,22.0,1130.84,"$24,878.40"
+21-Nov-2024,EAST,Software,S. Khan,13.0,1262.42,16411.47
+18/04/2025,NORTH,Services,T. Rao,46.0,499.46,22975 
+22-Jan-2024,South,Hardware,P. Iyer,19.0,823.58,15648.05
+10-Mar-2024,EAST,Software,K. Joshi,29.0,1138.33,33011.68
+05-Nov-2024,EAST,Hardware,R. Mehta,,769.01,33067.41
+05/06/2024,EAST,Services,V. Nair,35.0,502.75,17596.12
+22-Dec-2025, West ,Software,R. Mehta,,1172.35,30481.02
+03-Oct-2024,EAST,Services,N. Verma,2.0,506.97,1013.93
+2024-02-03,east,Hardware,R. Mehta,32.0,770.15,"$24,644.74"
+2024-11-03,NORTH,Services,K. Joshi,,504.14,14115.86
+25-Jan-2025,NORTH,Software,N. Verma,51.0,1181.17,60239.71
+22/09/2024,SOUTH,Services,R. Mehta,21.0,505.96,10625.11
+02/05/2024,north,Hardware,V. Nair,33.0,808.1,26667.28
+25/10/2024,east,Hardware,T. Rao,15.0,787.07,11806.09
+24-Jan-2025, North,Services,V. Nair,30.0,468.84,14065.14
+13-Mar-2024,SOUTH,Software,R. Mehta,33.0,1171.05,38644.59
+24-Jan-2024,west,Software,R. Mehta,33.0,1243.97,41050.99
+08/26/2024,South,Services,N. Verma,33.0,464.99,"$15,344.58"
+2025-07-03,North,Hardware,S. Khan,35.0,771.14,26989.94
+09/01/2025,WEST,Services,R. Mehta,23.0,477.61,10985.14
+13-Nov-2024,WEST,Services,T. Rao,6.0,473.3,2839.82
+10/27/2024,north,Hardware,V. Nair,28.0,804.67,22530.75
+03/23/2024,South,Services,S. Khan,,512.16,21510.59
+2024-04-01,WEST,Hardware,S. Khan,51.0,791.77,40380.07
+04/22/2024,north,Services,V. Nair,26.0,524.75,13643.47
+2024-06-04,east,Services,P. Iyer,26.0,485.81,12631.19
+06/16/2024,north,Hardware,V. Nair,38.0,748.94,28459.86
+2025-03-08,NORTH,Software,K. Joshi,16.0,1165.58,18649.32
+27-Apr-2024,east,Services,S. Khan,24.0,519.52,12468.56
+02-Oct-2024, West ,Software,N. Verma,12.0,1279.65,15355.8
+2024-04-20,EAST,Software,A. Sharma,28.0,1265.67,35438.72
+2025-12-22,south,Services,P. Iyer,24.0,480.08,11521.86
+15/07/2024,east,Services,R. Mehta,28.0,498.4,
+2024-08-24, West ,Software,A. Sharma,12.0,1276.73,15320.79
+21/12/2025,WEST,Hardware,R. Mehta,34.0,762.22,25915.64
+03/09/2024,West,Services,N. Verma,26.0,481.48,12518 
+2025-10-11,north,Hardware,T. Rao,25.0,861.44,21536 
+09/04/2025,west,Hardware,S. Khan,54.0,786.77,"$42,485.71"
+12-Jul-2024,East,Services,K. Joshi,35.0,493.64,17277.5
+10/04/2025,east,Services,K. Joshi,35.0,472.81,"$16,548.20"
+09/02/2024,WEST,Software,S. Khan,41.0,1214.88,49809.97
+04/09/2024,NORTH,Software,T. Rao,29.0,1291.21,37445.17
+04/14/2024,East,Hardware,K. Joshi,42.0,860.91,36158.18
+12/24/2024,East,Hardware,S. Khan,13.0,742.6,9653.86
+07-Oct-2025, West ,Hardware,N. Verma,32.0,760.07,24322 
+21-Feb-2024, North,Software,V. Nair,44.0,1211.77,"$53,317.67"
+09-May-2024,NORTH,Software,S. Khan,19.0,1169.64,"$22,223.18"
+09/10/2024,west,Hardware,T. Rao,30.0,852.03,25560.85
+18/08/2024,WEST,Software,R. Mehta,37.0,1212.38,44857.91
+2025-03-26,West,Services,T. Rao,59.0,466.53,27525.29
+12/04/2025, South,Software,K. Joshi,28.0,1246.6,34904.79
+12-Jul-2024,south,Software,N. Verma,10.0,1290.22,
+11/02/2025,NORTH,Services,T. Rao,27.0,530.53,14324.34
+06/28/2024,west,Hardware,V. Nair,19.0,830.35,15776.63
+08/03/2025, West ,Hardware,T. Rao,50.0,774.25,38712.55
+08/20/2025,South,Software,K. Joshi,34.0,1261.92,42905.15
+11/08/2024,North,Software,P. Iyer,25.0,1140.92,28522.99
+02/10/2024, West ,Services,T. Rao,16.0,491.79,7868.57
+04/01/2025,south,Services,S. Khan,33.0,491.64,16224.16
+17/12/2024,NORTH,Software,T. Rao,39.0,1180.16,46026 
+19-Oct-2025, North,Hardware,R. Mehta,48.0,839.91,40315.51
+2024-07-28,Nort,Hardware,V. Nair,35.0,756.81,26488.52
+11/09/2024,EAST,Hardware,R. Mehta,27.0,759.86,20516.22
+2025-07-02,East,Hardware,S. Khan,17.0,841.19,14300.25
+24/03/2024,north,Software,P. Iyer,,1233.73,8636.13
+11-Apr-2024,Nort,Software,R. Mehta,37.0,1283.74,"$47,498.44"
+07/01/2025,East,Hardware,T. Rao,27.0,784.96,21194.01
+15/12/2025,East,Software,P. Iyer,32.0,1181.56,37810.04
+21/01/2024,SOUTH,Services,A. Sharma,32.0,473.87,15164 
+2025-01-16,SOUTH,Services,K. Joshi,28.0,527.03,14757 
+15/03/2024,EAST,Hardware,V. Nair,36.0,861.3,31006.74
+03/22/2024,EAST,Hardware,P. Iyer,20.0,805.45,16108.9
+2025-01-25,west,Software,N. Verma,48.0,1121.57,53835 
+25/03/2024,WEST,Services,V. Nair,28.0,475.27,13307.64
+2024-08-20,Nort,Software,N. Verma,,1170.37,21066.63
+22/09/2025,West,Hardware,V. Nair,,801.88,16037.52
+04-Aug-2024, North,Services,T. Rao,46.0,463.14,21304.67
+08/12/2025,North,Hardware,V. Nair,35.0,828.34,28991.97
+26/05/2024, South,Services,R. Mehta,32.0,515.74,16503.65
+02/22/2025,EAST,Software,V. Nair,44.0,1123.68,"$49,442.00"
+08-Jul-2024,West,Hardware,P. Iyer,25.0,861.44,21536.1
+08/10/2025,SOUTH,Hardware,N. Verma,27.0,855.99,"$23,111.61"
+19-Jan-2024,south,Services,V. Nair,28.0,494.01,13832.35
+14-Jun-2025,Nort,Software,R. Mehta,28.0,1196.0,33488.08
+06-Apr-2024,South,Services,A. Sharma,27.0,463.11,12503.88
+25-May-2025,West,Services,A. Sharma,9.0,529.07,4761.6
+08-Sep-2024,north,Software,R. Mehta,35.0,1105.02,38675.62
+01/17/2025,South,Hardware,S. Khan,25.0,785.19,19629.85
+2025-11-03,NORTH,Software,S. Khan,22.0,1162.68,25578.87
+03-Oct-2024,north,Hardware,A. Sharma,20.0,827.4,
+2025-11-06,NORTH,Hardware,T. Rao,11.0,811.91,8931.01
+02-Sep-2025,south,Hardware,N. Verma,,850.19,28906.35
+04/19/2025, South,Hardware,P. Iyer,18.0,862.42,15523.54
+10-Jun-2024,Nort,Services,V. Nair,,471.73,8019.38
+23/06/2024, South,Hardware,S. Khan,10.0,826.65,8266.47
+09-Dec-2024,East,Hardware,R. Mehta,25.0,811.3,20282.44
+2025-05-23,west,Services,V. Nair,35.0,513.46,17971.0
+03/03/2025,EAST,Services,V. Nair,44.0,466.6,"$20,530.43"
+2024-11-12, West ,Hardware,A. Sharma,26.0,809.38,21043.92
+25/12/2024,East,Services,P. Iyer,32.0,537.68,17205.91
+23-Nov-2024,EAST,Hardware,T. Rao,25.0,790.43,19760.68
+08/25/2025,west,Software,P. Iyer,21.0,1236.89,25974.79
+13/09/2025,South,Software,P. Iyer,29.0,1259.65,
+06-Jul-2025,south,Software,P. Iyer,38.0,1154.86,43884.68
+26/03/2024,south,Software,A. Sharma,28.0,1169.09,32734.62
+2025-05-22,North,Hardware,R. Mehta,37.0,810.93,
+17-May-2025,west,Services,T. Rao,26.0,509.56,"$13,248.54"
+08/06/2025,south,Software,A. Sharma,23.0,1220.4,"$28,069.21"
+2024-04-20,EAST,Software,A. Sharma,28.0,1265.67,35438.72
+09/27/2025, South,Software,T. Rao,18.0,1128.42,20311.6
+26-Nov-2025,EAST,Services,S. Khan,32.0,538.37,17227.9
+2024-12-20,WEST,Hardware,N. Verma,41.0,744.37,30518.99
+2025-06-10,west,Hardware,T. Rao,25.0,790.26,"$19,756.62"
+27/04/2025,West,Software,T. Rao,37.0,1135.4,42009.67
+2024-02-02,WEST,Hardware,P. Iyer,43.0,747.56,
+21/04/2025,north,Software,K. Joshi,35.0,1246.9,43641.56
+08/03/2024, North,Services,T. Rao,36.0,537.23,19340.41
+04/08/2024,north,Software,S. Khan,21.0,1237.64,"$25,990.39"
+2024-08-20,Nort,Software,N. Verma,,1170.37,21066.63
+10/07/2025,west,Hardware,A. Sharma,,780.33,14045.93
+08/04/2025,EAST,Services,T. Rao,25.0,492.4,12310.04
+07/10/2025,south,Software,V. Nair,30.0,1260.66,37819.85
+25/11/2025,west,Services,P. Iyer,34.0,470.83,"$16,008.16"
+2025-09-12,NORTH,Hardware,N. Verma,21.0,815.23,17119.73
+02/28/2025,WEST,Software,A. Sharma,41.0,1146.39,47001.9
+08/01/2025,north,Services,V. Nair,55.0,479.1,26351 
+10-Sep-2025,east,Services,K. Joshi,25.0,495.46,12386.55
+24/05/2025,West,Hardware,A. Sharma,45.0,792.89,35679.86
+24-Nov-2024,South,Services,A. Sharma,13.0,531.41,"$6,908.38"
+2024-02-04,west,Services,A. Sharma,18.0,528.67,9516.04
+06-Apr-2025, South,Services,A. Sharma,54.0,462.35,24966.98
+15-May-2024,EAST,Hardware,K. Joshi,27.0,783.62,21157.69
+02/01/2024,NORTH,Services,R. Mehta,24.0,538.66,12927.8
+02-May-2024,north,Services,V. Nair,68.0,514.72,"$35,000.76"
+03/26/2025,east,Hardware,R. Mehta,23.0,815.12,18747.85
+22-Jan-2025,North,Services,N. Verma,43.0,493.42,21217.12
+23/06/2025,WEST,Hardware,K. Joshi,35.0,755.58,26445.37
+06/04/2024,North,Software,P. Iyer,41.0,1171.38,48026.4
+01/05/2025,east,Software,K. Joshi,33.0,1148.29,37893.52
+10/03/2025,east,Services,P. Iyer,,525.96,17882.68
+18/10/2025,SOUTH,Hardware,A. Sharma,31.0,819.99,25419.65
+23-Dec-2025,Nort,Hardware,T. Rao,27.0,833.2,22496.48
+27/07/2024,WEST,Software,P. Iyer,38.0,1277.6,48548.74
+12/07/2024,South,Software,N. Verma,30.0,1293.56,38806.71
+22-Jun-2025,WEST,Services,P. Iyer,38.0,477.34,"$18,138.89"
+2024-05-10,Nort,Hardware,P. Iyer,18.0,741.8,13352.38
+15/03/2025,east,Hardware,N. Verma,52.0,777.79,
+16-May-2025,NORTH,Hardware,N. Verma,19.0,820.97,15598.37
+05/09/2024,East,Services,N. Verma,,495.13,15844.19
+08/01/2025,north,Services,V. Nair,55.0,479.1,26351 
+2025-06-09,Nort,Hardware,R. Mehta,47.0,831.6,39085 
+2025-11-08,WEST,Software,T. Rao,33.0,1153.78,38074.9
+01/24/2024,Nort,Services,R. Mehta,,537.9,13985.41
+05/10/2024,South,Services,S. Khan,20.0,469.45,9389.06
+2025-04-26,Nort,Services,R. Mehta,67.0,512.26,34321.49
+03/14/2025,South,Software,S. Khan,17.0,1198.39,20372.56
+22-Jan-2025,South,Hardware,K. Joshi,26.0,848.53,22061.71
+08/01/2024, West ,Software,P. Iyer,27.0,1216.61,"$32,848.60"
+19/02/2025, North,Hardware,S. Khan,52.0,780.52,40587.02
+14/05/2025,north,Services,N. Verma,34.0,464.14,15781 
+2024-10-26,West,Software,K. Joshi,34.0,1225.39,41663.42
+09-Aug-2024,SOUTH,Services,T. Rao,22.0,471.82,"$10,380.02"
+2025-08-19,East,Hardware,R. Mehta,24.0,743.44,"$17,842.68"
+17/09/2025,West,Hardware,K. Joshi,32.0,806.35,25803.23
+07/07/2025,east,Services,P. Iyer,31.0,491.95,15250.3
+04/20/2025,west,Software,P. Iyer,9.0,1217.85,10960.62
+07-Jul-2024,north,Services,R. Mehta,28.0,506.49,14181.8
+03/09/2024,South,Hardware,S. Khan,34.0,823.63,28003.26
+2024-01-05,Nort,Software,R. Mehta,37.0,1218.6,45088.02
+25-Oct-2024,WEST,Hardware,K. Joshi,16.0,863.6,13817.6
+03-Aug-2024, West ,Hardware,K. Joshi,15.0,767.28,11509.16
+07/08/2024,WEST,Software,N. Verma,29.0,1216.17,35268.82
+26-Dec-2025,South,Hardware,A. Sharma,22.0,779.3,17144.55
+09/16/2025,North,Software,P. Iyer,39.0,1106.12,43138.6
+2024-03-16,east,Services,K. Joshi,55.0,517.8,28478.79
+12/25/2025,EAST,Services,A. Sharma,52.0,512.08,"$26,628.05"
+2024-02-07,North,Services,K. Joshi,37.0,503.19,18617.93
+08/15/2025,east,Software,S. Khan,24.0,1178.2,28276.81
+22-Nov-2024,south,Software,P. Iyer,22.0,1229.33,27045.2
+27/09/2025,South,Hardware,S. Khan,14.0,786.49,"$11,010.90"
+06/28/2025,EAST,Hardware,T. Rao,32.0,741.56,23729.82
+02/18/2024,south,Software,K. Joshi,30.0,1223.88,36716 
+05/17/2024,east,Hardware,R. Mehta,29.0,835.38,24226.04
+2025-06-24,EAST,Hardware,R. Mehta,43.0,817.04,35132.87
+15/09/2024,SOUTH,Hardware,T. Rao,36.0,837.67,
+13-May-2025,east,Software,T. Rao,52.0,1213.56,63104.97
+2025-10-01,West,Services,R. Mehta,,527.84,4222.75
+2025-12-06,West,Hardware,S. Khan,50.0,848.36,42418.11
+05/06/2025, North,Services,A. Sharma,43.0,538.94,23174.22
+10/05/2024,North,Services,N. Verma,24.0,478.34,11480 
+05/07/2024,West,Software,S. Khan,11.0,1188.0,13067.95
+08/27/2025,EAST,Services,K. Joshi,13.0,494.43,6427.55
+09/27/2025,North,Services,S. Khan,37.0,460.97,"$17,055.88"
+2024-03-23, North,Services,A. Sharma,15.0,539.7,8095.5
+09/06/2025,East,Services,S. Khan,41.0,488.86,"$20,043.33"
+12/17/2025, West ,Hardware,A. Sharma,33.0,778.27,25682.83
+12/08/2024, North,Services,R. Mehta,28.0,523.95,"$14,670.68"
+2025-02-22,South,Services,K. Joshi,25.0,461.47,"$11,536.86"
+16-Jul-2025,west,Software,T. Rao,17.0,1116.12,18974 
+03-Mar-2024,SOUTH,Services,R. Mehta,30.0,477.94,14338.25
+19/02/2025,south,Software,A. Sharma,34.0,1271.39,43227.39
+2024-07-09,EAST,Hardware,T. Rao,25.0,807.8,20195 
+10/14/2024,EAST,Hardware,V. Nair,20.0,736.59,14731.86
+18-Jul-2024,west,Hardware,R. Mehta,7.0,815.63,5709.39
+2025-05-03,south,Services,R. Mehta,28.0,509.43,14263.98
+2025-02-18,South,Services,R. Mehta,23.0,490.14,11273.12
+2025-12-20,EAST,Software,N. Verma,,1209.38,55631.34
+25/10/2025,South,Hardware,A. Sharma,30.0,758.71,22761.33
+05/21/2025, West ,Software,K. Joshi,41.0,1187.63,"$48,692.91"
+12/21/2024, West ,Services,T. Rao,27.0,496.96,"$13,417.80"
+07/08/2025, South,Software,N. Verma,30.0,1250.84,37525.3
+06/15/2024,SOUTH,Software,T. Rao,12.0,1260.06,
+19-Jun-2025,North,Services,A. Sharma,40.0,464.82,18593 
+13-Oct-2024,East,Hardware,V. Nair,16.0,804.79,12876.59
+2025-01-23,South,Services,R. Mehta,26.0,492.13,
+02/07/2024,South,Hardware,P. Iyer,31.0,781.61,24229.79
+2024-01-26,north,Hardware,K. Joshi,37.0,759.48,28100.6
+03/10/2025,West,Hardware,R. Mehta,41.0,798.0,32718.12
+01/07/2024,West,Hardware,T. Rao,11.0,794.77,8742.46
+2025-02-28,East,Services,K. Joshi,,525.5,14188.58
+11/09/2025, North,Services,K. Joshi,35.0,517.87,18125.53
+2025-03-11,NORTH,Software,V. Nair,32.0,1243.09,39778.85
+11/11/2025,North,Hardware,R. Mehta,19.0,825.04,15675.74
+14-Apr-2024,Nort,Software,V. Nair,25.0,1222.08,30552.03
+24/01/2025,East,Hardware,A. Sharma,25.0,838.5,20962.46
+02/03/2025,east,Services,T. Rao,39.0,468.18,18258.84
+15/07/2025,North,Hardware,T. Rao,51.0,792.67,"$40,426.06"
+2024-01-28, South,Software,N. Verma,25.0,1136.74,28418.52
+19/09/2025,WEST,Services,S. Khan,33.0,490.56,16188.32
+09/09/2025,EAST,Hardware,A. Sharma,,765.05,13770.93
+09-Jun-2024,EAST,Software,K. Joshi,33.0,1149.6,37936.84
+03-Sep-2024, North,Services,V. Nair,36.0,466.98,"$16,811.40"
+10/01/2024,west,Software,T. Rao,36.0,1252.08,45075.02
+09-May-2024,West,Hardware,K. Joshi,38.0,822.63,31259.81
+06/09/2024,NORTH,Services,N. Verma,26.0,531.35,13815.15
+18-Mar-2024, West ,Hardware,K. Joshi,29.0,859.73,24932.22
+19/06/2024,west,Software,P. Iyer,28.0,1224.84,"$34,295.65"
+2025-02-05,WEST,Services,A. Sharma,41.0,491.81,"$20,164.11"
+09/15/2025,South,Services,A. Sharma,22.0,468.17,10300 
+2025-07-15,north,Services,K. Joshi,43.0,517.41,22248.54
+23-Dec-2025,West,Services,R. Mehta,37.0,504.2,"$18,655.44"
+11/04/2025,West,Hardware,R. Mehta,33.0,742.38,24498.53
+09/05/2025,North,Hardware,K. Joshi,,837.16,24277.73
+14/11/2024,East,Services,T. Rao,24.0,515.3,12367.15
+2025-08-04,North,Hardware,K. Joshi,6.0,805.09,4830.51
+22-Oct-2025,west,Software,K. Joshi,20.0,1272.92,25458.5
+07/13/2025,North,Services,K. Joshi,39.0,481.93,18795.38
+2025-02-13,North,Software,S. Khan,39.0,1278.05,49843.97
+2024-12-24,west,Software,K. Joshi,3.0,1228.83,3686.5
+04/19/2024,WEST,Software,A. Sharma,25.0,1237.63,30940.68
+02/02/2024,North,Hardware,A. Sharma,24.0,792.24,19013.64
+2025-01-16, South,Hardware,A. Sharma,18.0,857.6,15436.71
+26-Jul-2024,South,Hardware,K. Joshi,18.0,831.99,"$14,975.79"
+09-Apr-2025,EAST,Hardware,A. Sharma,37.0,852.36,31537.18
+21-Apr-2025, West ,Services,K. Joshi,35.0,486.96,17043.61
+2025-10-06,east,Hardware,A. Sharma,32.0,749.56,23985.89
+12/02/2025,south,Hardware,V. Nair,27.0,807.66,21807 
+08-Jan-2025,west,Services,V. Nair,14.0,480.78,6730.92
+2024-08-20,EAST,Hardware,R. Mehta,17.0,808.19,13739.19
+25/02/2024,NORTH,Software,K. Joshi,41.0,1126.96,46205.45
+03/10/2024, North,Software,T. Rao,31.0,1163.85,36079.37
+27/09/2024,north,Software,R. Mehta,44.0,1261.61,"$55,510.64"
+25/06/2025, West ,Software,N. Verma,39.0,1185.36,
+07/12/2025, South,Hardware,T. Rao,20.0,805.12,16102.43
+16/06/2025,south,Services,P. Iyer,40.0,481.81,"$19,272.40"
+2024-12-23,south,Software,A. Sharma,44.0,1183.26,52063.28
+10-Dec-2025,north,Hardware,P. Iyer,31.0,744.02,23064.61
+04/07/2024, North,Software,A. Sharma,36.0,1294.09,46587.25
+02-Dec-2025,south,Software,A. Sharma,14.0,1244.32,
+2025-03-12,West,Software,S. Khan,28.0,1136.16,31812.39
+02/11/2025,South,Software,K. Joshi,41.0,1219.87,50014.65
+2024-02-28,South,Software,A. Sharma,23.0,1145.94,26356.63
+06/07/2024, West ,Services,R. Mehta,23.0,466.22,10723 
+11/06/2025,west,Hardware,K. Joshi,23.0,797.56,"$18,343.79"
+05/06/2025,east,Services,N. Verma,35.0,507.48,17761.91
+13-Jan-2024,East,Software,P. Iyer,17.0,1243.64,21141.82
+12/18/2024,east,Software,T. Rao,33.0,1236.92,40818.26
+2024-03-17, South,Hardware,S. Khan,41.0,856.34,35109.82
+03-Apr-2024,east,Services,S. Khan,22.0,466.47,10262.34
+24-Dec-2024,West,Hardware,A. Sharma,10.0,825.12,8251.25
+24-Oct-2025,Nort,Software,P. Iyer,23.0,1288.29,29630.59
+08/12/2025,EAST,Hardware,S. Khan,39.0,863.34,33670.37
+09/02/2024,South,Hardware,T. Rao,,761.82,25901.93
+23/04/2024,East,Software,N. Verma,11.0,1156.14,12717.5
+25/01/2024,west,Services,V. Nair,21.0,513.27,10778.75
+26/07/2025,South,Hardware,K. Joshi,23.0,744.65,17127.05
+26/03/2025,east,Software,K. Joshi,35.0,1107.53,38763.43
+01/21/2024,south,Services,N. Verma,18.0,476.64,"$8,579.44"
+20/11/2025,west,Hardware,R. Mehta,8.0,791.7,6333.62
+2024-07-08, South,Services,N. Verma,10.0,536.32,5363.24
+02/24/2024,south,Services,S. Khan,29.0,525.44,15237.79
+09-Feb-2025,East,Hardware,K. Joshi,36.0,757.3,27262.67
+03/11/2024,SOUTH,Software,R. Mehta,24.0,1138.28,27318.73
+01-Jul-2025,EAST,Hardware,P. Iyer,28.0,832.62,23313.34
+2024-07-21,east,Hardware,K. Joshi,,806.64,27425.9
+22/10/2025,east,Software,V. Nair,21.0,1144.99,24044.88
+26/03/2024,EAST,Services,R. Mehta,32.0,523.58,16754.72
+05/10/2024,SOUTH,Software,A. Sharma,24.0,1141.59,27398.21
+14-Dec-2024,EAST,Services,V. Nair,29.0,515.79,"$14,958.02"
+10/20/2024,North,Services,R. Mehta,37.0,515.52,19074.09
+01/02/2025,West,Software,S. Khan,26.0,1146.97,29821.3
+26-Nov-2025,WEST,Software,R. Mehta,29.0,1186.49,"$34,408.33"
+2025-10-28, North,Hardware,S. Khan,,820.03,30341.08
+03/26/2025,East,Services,V. Nair,18.0,538.2,
+09/19/2024,Nort,Hardware,T. Rao,32.0,759.94,24318.13
+05/08/2025,South,Hardware,R. Mehta,9.0,752.99,"$6,776.89"
+2025-10-02,EAST,Services,A. Sharma,30.0,520.89,"$15,626.69"
+2025-05-14, West ,Hardware,A. Sharma,57.0,805.85,45933.33
+2024-11-15,NORTH,Hardware,T. Rao,41.0,807.63,33112.99
+24-Nov-2024,East,Services,P. Iyer,33.0,502.37,16578.31
+23/12/2024, South,Services,T. Rao,27.0,466.94,12607.28
+09-Aug-2025,West,Services,R. Mehta,32.0,494.09,15810.77
+2024-08-24,East,Software,S. Khan,25.0,1206.17,30154.14
+2024-03-22,NORTH,Software,K. Joshi,40.0,1264.84,50593.61
+2024-06-01,east,Services,A. Sharma,29.0,463.47,13440.69
+20-Feb-2025,east,Hardware,N. Verma,42.0,743.41,31223.38
+08-Apr-2024,WEST,Services,V. Nair,32.0,493.57,15794.18
+02/08/2025,WEST,Services,K. Joshi,33.0,511.08,16865.71
+10/18/2025,west,Services,V. Nair,34.0,501.93,17065.71
+04/18/2025,east,Software,V. Nair,47.0,1229.76,57798.8
+11-Feb-2025,North,Hardware,S. Khan,47.0,770.18,36198.44
+2024-06-06, West ,Services,T. Rao,25.0,475.05,11876.24
+04-Oct-2024,north,Hardware,P. Iyer,44.0,749.17,
+21-Sep-2024,South,Services,T. Rao,23.0,535.07,"$12,306.55"
+14/06/2024,East,Software,V. Nair,13.0,1261.98,16405.68
+21-Oct-2025,EAST,Hardware,A. Sharma,39.0,755.4,29460.63
+2024-04-20, North,Services,A. Sharma,38.0,533.06,"$20,256.25"
+06/18/2024, South,Software,T. Rao,13.0,1285.87,16716.33
+2024-05-24,south,Hardware,S. Khan,20.0,740.99,
+26-Dec-2025,South,Hardware,K. Joshi,32.0,760.47,24335.12
+11/10/2024, South,Services,V. Nair,24.0,506.1,12146.47
+08/22/2025,west,Hardware,P. Iyer,28.0,814.75,22812.95
+24-Feb-2024,North,Services,S. Khan,35.0,515.58,18045 
+01/15/2025,EAST,Hardware,K. Joshi,18.0,802.34,14442.07
+11/04/2025, South,Hardware,A. Sharma,26.0,817.47,"$21,254.24"
+05/01/2024,NORTH,Hardware,R. Mehta,34.0,791.29,"$26,903.82"
+14-Aug-2024, South,Hardware,A. Sharma,27.0,831.78,22457.99
+2025-12-15,south,Software,K. Joshi,23.0,1292.41,29725 
+03/11/2024,north,Hardware,N. Verma,41.0,840.6,34465 
+13-Mar-2025, South,Services,T. Rao,14.0,515.6,7218.38
+21/12/2024,North,Services,V. Nair,35.0,472.37,16533 
+18/01/2025,south,Software,P. Iyer,31.0,1112.66,34492.44
+09/02/2024, West ,Services,K. Joshi,30.0,515.67,
+04/05/2024,WEST,Software,K. Joshi,26.0,1106.08,28758.1
+15-Sep-2025,East,Services,V. Nair,33.0,524.17,17297.62
+04/25/2025,EAST,Hardware,R. Mehta,26.0,827.63,21518.27
+11/10/2024,East,Software,K. Joshi,35.0,1173.65,41077.73
+11/06/2024,Nort,Software,K. Joshi,9.0,1176.52,10588.71
+12-May-2025,south,Hardware,K. Joshi,22.0,760.11,16722.39
+04/11/2025, North,Software,S. Khan,53.0,1222.22,64777.79
+28-Dec-2024, South,Hardware,S. Khan,19.0,853.42,16214.91
+2024-06-14,SOUTH,Hardware,V. Nair,,797.65,25524.91
+2024-11-28, North,Hardware,P. Iyer,4.0,787.3,3149.19
+2025-06-28,Nort,Hardware,K. Joshi,37.0,850.78,31479 
+14/07/2024,south,Software,P. Iyer,18.0,1132.88,20391.84
+24/05/2025, South,Software,R. Mehta,28.0,1201.39,33638.89
+2025-03-03,NORTH,Services,V. Nair,46.0,537.4,
+24/04/2025, North,Hardware,K. Joshi,14.0,837.08,11719.14
+06/12/2024,west,Software,S. Khan,32.0,1204.43,38541.91
+06/18/2024,North,Software,S. Khan,,1209.51,

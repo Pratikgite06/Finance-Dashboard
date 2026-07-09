@@ -1,0 +1,27 @@
+{
+  "sales": {
+    "raw_rows": 874,
+    "clean_rows": 846,
+    "issues_detected": 561,
+    "auto_fixed": 554,
+    "flagged_for_removal": 3,
+    "duplicates_removed": 25,
+    "revenue_values_recovered": 33,
+    "units_values_recovered": 50
+  },
+  "expenses": {
+    "raw_rows": 500,
+    "clean_rows": 486,
+    "issues_detected": 254,
+    "auto_fixed": 252,
+    "flagged_for_removal": 2,
+    "duplicates_removed": 12,
+    "amount_values_imputed": 24
+  },
+  "overall": {
+    "total_issues_detected": 815,
+    "total_auto_fixed": 806,
+    "pct_issues_auto_resolved": 98.9,
+    "note": "Manual effort reduction estimated from the share of data-quality issues (missing values, duplicates, inconsistent formatting) resolved automatically vs. requiring manual row-by-row review."
+  }
+}
