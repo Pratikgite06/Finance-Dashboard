@@ -2,7 +2,7 @@
 # Finance Dashboard & Data Analytics Tool
 
 A company sales & expense P&L pipeline: messy raw data → automated Python cleaning →
-statistical analysis → interactive Excel dashboard, with steps to rebuild the same
+statistical analysis → interactive Excel dashboard, with steps to rebuild same
 visuals in Power BI and IBM Cognos.
 
 ## What's in here
